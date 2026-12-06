@@ -18,5 +18,8 @@
  "snakesandladders.where": "Onde cada um está",
  "snakesandladders.board_kind": "Tabuleiro",
  "snakesandladders.intro": "Cobras e escadas com a Emkay pela voz - para a família toda. \"Jogar cobras e escadas com Sonia e papai\": cada um tem uma peça, e a Emkay também joga. Diga jogue, ou o número que tirou num dado de verdade. A Emkay anda as peças, subindo as escadas e descendo as cobras. No seu próprio tabuleiro, digam à Emkay onde as peças param. Diga \"jogar cobras e escadas\".",
- "snakesandladders.rules": "Regras • Cada um tem uma peça na casa 0; a Emkay também joga. Na sua vez, jogue um dado e ande essas casas. • Caiu no pé de uma escada: suba. Caiu na cabeça de uma cobra: escorregue até o rabo. • Um seis dá outra jogada. O primeiro a chegar no 100 ganha - se tirar demais, volta a partir do 100. • Diga jogue, e a Emkay joga por você - ou jogue um dado de verdade e diga o número: tirei 4. • No seu próprio tabuleiro, cujas cobras e escadas a Emkay não conhece: movam as peças vocês mesmos e digam à Emkay onde cada uma para."
+ "snakesandladders.rules": "Regras • Cada um tem uma peça na casa 0; a Emkay também joga. Na sua vez, jogue um dado e ande essas casas. • Caiu no pé de uma escada: suba. Caiu na cabeça de uma cobra: escorregue até o rabo. • Um seis dá outra jogada. O primeiro a chegar no 100 ganha - se tirar demais, volta a partir do 100. • Diga jogue, e a Emkay joga por você - ou jogue um dado de verdade e diga o número: tirei 4. • No seu próprio tabuleiro, cujas cobras e escadas a Emkay não conhece: movam as peças vocês mesmos e digam à Emkay onde cada uma para.",
+ "snakesandladders.board_label": "Tabuleiro",
+ "snakesandladders.board_screen": "O tabuleiro da Emkay na tela",
+ "snakesandladders.board_own": "Seu próprio tabuleiro - vocês dizem à Emkay onde as peças param"
 }

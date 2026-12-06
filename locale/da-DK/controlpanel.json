@@ -18,5 +18,8 @@
  "snakesandladders.where": "Hvor alle står",
  "snakesandladders.board_kind": "Bræt",
  "snakesandladders.intro": "Stigespil med Emkay med stemmen - for hele familien. \"Spil stigespil med Sonia og far\": alle får en brik, og Emkay er også med. Sig slå, eller det tal du slog med en rigtig terning. Emkay rykker brikkerne, op ad stigerne og ned ad slangerne. På jeres eget bræt siger I til Emkay, hvor brikkerne ender. Sig \"spil stigespil\".",
- "snakesandladders.rules": "Regler • Alle har en brik på felt 0; Emkay er også med. Man skiftes til at slå med én terning og flytte så mange felter. • Lander du for foden af en stige: kravl op ad den. Lander du på en slanges hoved: rutsj ned til halen. • En sekser giver et slag til. Den første, der lander på 100, vinder - slår du for meget, går du tilbage fra 100. • Sig slå, så slår Emkay for dig - eller slå med en rigtig terning og sig tallet: jeg slog 4. • På jeres eget bræt, hvis slanger og stiger Emkay ikke kender: flyt selv brikkerne og sig til Emkay, hvor hver brik ender."
+ "snakesandladders.rules": "Regler • Alle har en brik på felt 0; Emkay er også med. Man skiftes til at slå med én terning og flytte så mange felter. • Lander du for foden af en stige: kravl op ad den. Lander du på en slanges hoved: rutsj ned til halen. • En sekser giver et slag til. Den første, der lander på 100, vinder - slår du for meget, går du tilbage fra 100. • Sig slå, så slår Emkay for dig - eller slå med en rigtig terning og sig tallet: jeg slog 4. • På jeres eget bræt, hvis slanger og stiger Emkay ikke kender: flyt selv brikkerne og sig til Emkay, hvor hver brik ender.",
+ "snakesandladders.board_label": "Bræt",
+ "snakesandladders.board_screen": "Emkays bræt på skærmen",
+ "snakesandladders.board_own": "Jeres eget bræt - I siger til Emkay, hvor brikkerne ender"
 }

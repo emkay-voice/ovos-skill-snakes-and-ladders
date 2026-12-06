@@ -10,7 +10,7 @@ form["fields"].append({"name": "board", "label": "snakesandladders.board_label",
                        "options": [{"value": v, "label": f"snakesandladders.board_{v}"} for v in ("screen", "own")]})
 (ROOT / "controlpanel.json").write_text(json.dumps(page, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 for folder in (ROOT / "locale").iterdir():
-    f = folder / "snakesandladders.json"
+    f = folder / "snakes_and_ladders.json"
     if not f.exists():
         continue
     w = json.loads(f.read_text(encoding="utf-8"))

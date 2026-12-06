@@ -18,5 +18,8 @@
  "snakesandladders.where": "Where everyone is",
  "snakesandladders.board_kind": "Board",
  "snakesandladders.intro": "Snakes and ladders with Emkay, by voice - for the whole family. \"Play snakes and ladders with Sonia and dad\": everyone gets a piece, and Emkay plays too. Say roll, or the number you rolled on a real die. Emkay moves the pieces, up the ladders and down the snakes. On your own board, tell Emkay where each piece ends. Say \"play snakes and ladders\".",
- "snakesandladders.rules": "Rules • Everyone has a piece on square 0; Emkay plays too. Take turns to roll one die and move that many squares. • Land at the foot of a ladder: climb up it. Land on a snake's head: slide down to its tail. • A six gives another roll. The first to land on 100 wins - roll too much, and you bounce back from 100. • Say roll, and Emkay rolls for you - or roll a real die and say the number: I rolled 4. • On your own board, whose snakes and ladders Emkay does not know: move the pieces yourself and tell Emkay where each one ends."
+ "snakesandladders.rules": "Rules • Everyone has a piece on square 0; Emkay plays too. Take turns to roll one die and move that many squares. • Land at the foot of a ladder: climb up it. Land on a snake's head: slide down to its tail. • A six gives another roll. The first to land on 100 wins - roll too much, and you bounce back from 100. • Say roll, and Emkay rolls for you - or roll a real die and say the number: I rolled 4. • On your own board, whose snakes and ladders Emkay does not know: move the pieces yourself and tell Emkay where each one ends.",
+ "snakesandladders.board_label": "Board",
+ "snakesandladders.board_screen": "Emkay's board on the screen",
+ "snakesandladders.board_own": "Your own board - you tell Emkay where the pieces end"
 }

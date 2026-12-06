@@ -18,5 +18,8 @@
  "snakesandladders.where": "Var alla står",
  "snakesandladders.board_kind": "Bräde",
  "snakesandladders.intro": "Ormar och stegar med Emkay med rösten - för hela familjen. \"Spela ormar och stegar med Sonia och pappa\": alla får en pjäs, och Emkay spelar också. Säg slå, eller siffran du slog med en riktig tärning. Emkay flyttar pjäserna, uppför stegarna och nerför ormarna. På ert eget bräde säger ni till Emkay var pjäserna hamnar. Säg \"spela ormar och stegar\".",
- "snakesandladders.rules": "Regler • Alla har en pjäs på ruta 0; Emkay spelar också. Turas om att slå en tärning och flytta så många rutor. • Landar du vid foten av en stege: klättra upp. Landar du på ett ormhuvud: glid ner till svansen. • En sexa ger ett slag till. Den som först landar på 100 vinner - slår du för mycket studsar du tillbaka från 100. • Säg slå, så slår Emkay åt dig - eller slå en riktig tärning och säg siffran: jag slog 4. • På ert eget bräde, vars ormar och stegar Emkay inte känner: flytta pjäserna själva och säg till Emkay var varje pjäs hamnar."
+ "snakesandladders.rules": "Regler • Alla har en pjäs på ruta 0; Emkay spelar också. Turas om att slå en tärning och flytta så många rutor. • Landar du vid foten av en stege: klättra upp. Landar du på ett ormhuvud: glid ner till svansen. • En sexa ger ett slag till. Den som först landar på 100 vinner - slår du för mycket studsar du tillbaka från 100. • Säg slå, så slår Emkay åt dig - eller slå en riktig tärning och säg siffran: jag slog 4. • På ert eget bräde, vars ormar och stegar Emkay inte känner: flytta pjäserna själva och säg till Emkay var varje pjäs hamnar.",
+ "snakesandladders.board_label": "Bräde",
+ "snakesandladders.board_screen": "Emkays bräde på skärmen",
+ "snakesandladders.board_own": "Ert eget bräde - ni säger till Emkay var pjäserna hamnar"
 }

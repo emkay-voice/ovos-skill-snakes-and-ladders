@@ -18,5 +18,8 @@
  "snakesandladders.where": "Où en est chacun",
  "snakesandladders.board_kind": "Plateau",
  "snakesandladders.intro": "Serpents et échelles avec Emkay, à la voix - pour toute la famille. \"Joue à serpents et échelles avec Sonia et papa\" : chacun a un pion, et Emkay joue aussi. Dis lance, ou le nombre fait avec un vrai dé. Emkay déplace les pions, en haut des échelles et en bas des serpents. Sur votre propre plateau, dites à Emkay où arrivent les pions. Dis \"joue à serpents et échelles\".",
- "snakesandladders.rules": "Règles • Chacun a un pion sur la case 0 ; Emkay joue aussi. À tour de rôle, lance un dé et avance d'autant de cases. • Au pied d'une échelle : grimpe. Sur la tête d'un serpent : glisse jusqu'à sa queue. • Un six donne un autre lancer. Le premier sur 100 gagne - si tu fais trop, tu repars en arrière depuis 100. • Dis lance, et Emkay lance pour toi - ou lance un vrai dé et dis le nombre : j'ai fait 4. • Sur votre propre plateau, dont Emkay ne connaît pas les serpents et les échelles : déplacez les pions vous-mêmes et dites à Emkay où chacun arrive."
+ "snakesandladders.rules": "Règles • Chacun a un pion sur la case 0 ; Emkay joue aussi. À tour de rôle, lance un dé et avance d'autant de cases. • Au pied d'une échelle : grimpe. Sur la tête d'un serpent : glisse jusqu'à sa queue. • Un six donne un autre lancer. Le premier sur 100 gagne - si tu fais trop, tu repars en arrière depuis 100. • Dis lance, et Emkay lance pour toi - ou lance un vrai dé et dis le nombre : j'ai fait 4. • Sur votre propre plateau, dont Emkay ne connaît pas les serpents et les échelles : déplacez les pions vous-mêmes et dites à Emkay où chacun arrive.",
+ "snakesandladders.board_label": "Plateau",
+ "snakesandladders.board_screen": "Le plateau d'Emkay à l'écran",
+ "snakesandladders.board_own": "Votre propre plateau - vous dites à Emkay où arrivent les pions"
 }

@@ -18,5 +18,8 @@
  "snakesandladders.where": "Waar iedereen staat",
  "snakesandladders.board_kind": "Bord",
  "snakesandladders.intro": "Slangen en ladders met Emkay met je stem - voor het hele gezin. \"Speel slangen en ladders met Sonia en papa\": iedereen krijgt een pion, en Emkay speelt mee. Zeg gooi, of het getal dat je met een echte dobbelsteen gooide. Emkay zet de pionnen, de ladders op en de slangen af. Op jullie eigen bord zeg je Emkay waar de pionnen eindigen. Zeg \"speel slangen en ladders\".",
- "snakesandladders.rules": "Regels • Iedereen heeft een pion op vak 0; Emkay speelt mee. Om de beurt gooi je met één dobbelsteen en zet je zoveel vakken. • Kom je onderaan een ladder: klim omhoog. Kom je op de kop van een slang: glij omlaag naar de staart. • Een zes geeft nog een worp. Wie het eerst op 100 komt, wint - gooi je te veel, dan kaats je terug van 100. • Zeg gooi, dan gooit Emkay voor je - of gooi met een echte dobbelsteen en zeg het getal: ik gooide 4. • Op jullie eigen bord, waarvan Emkay de slangen en ladders niet kent: zet de pionnen zelf en zeg Emkay waar elke pion eindigt."
+ "snakesandladders.rules": "Regels • Iedereen heeft een pion op vak 0; Emkay speelt mee. Om de beurt gooi je met één dobbelsteen en zet je zoveel vakken. • Kom je onderaan een ladder: klim omhoog. Kom je op de kop van een slang: glij omlaag naar de staart. • Een zes geeft nog een worp. Wie het eerst op 100 komt, wint - gooi je te veel, dan kaats je terug van 100. • Zeg gooi, dan gooit Emkay voor je - of gooi met een echte dobbelsteen en zeg het getal: ik gooide 4. • Op jullie eigen bord, waarvan Emkay de slangen en ladders niet kent: zet de pionnen zelf en zeg Emkay waar elke pion eindigt.",
+ "snakesandladders.board_label": "Bord",
+ "snakesandladders.board_screen": "Emkays bord op het scherm",
+ "snakesandladders.board_own": "Jullie eigen bord - je zegt Emkay waar de pionnen eindigen"
 }
