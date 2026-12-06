@@ -1,0 +1,116 @@
+{
+ "controlpanel": 1,
+ "id": "snakesandladders",
+ "title": "snakesandladders.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.snakesandladders.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "snakesandladders.intro"
+  },
+  {
+   "type": "text",
+   "text": "snakesandladders.rules"
+  },
+  {
+   "type": "status",
+   "heading": "snakesandladders.game",
+   "query": "ovos.snakesandladders.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "snakesandladders.none",
+     "when": "!saved"
+    },
+    {
+     "text": "snakesandladders.playing",
+     "when": "playing"
+    },
+    {
+     "label": "snakesandladders.where",
+     "value": "{where}",
+     "when": "saved"
+    },
+    {
+     "label": "snakesandladders.board_kind",
+     "value": "{board_kind}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "snakesandladders.play",
+     "send": "ovos.snakesandladders.start",
+     "done": "snakesandladders.started",
+     "when": "!playing"
+    },
+    {
+     "label": "snakesandladders.reset",
+     "send": "ovos.snakesandladders.reset",
+     "done": "snakesandladders.was_reset",
+     "when": "saved",
+     "confirm": "snakesandladders.confirm_reset"
+    },
+    {
+     "label": "snakesandladders.stop",
+     "send": "ovos.snakesandladders.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "snakesandladders.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "snakesandladders.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "snakesandladders.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "snakesandladders.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "snakesandladders.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "snakesandladders.layout_landscape"
+      }
+     ]
+    },
+    {
+     "name": "board",
+     "label": "snakesandladders.board_label",
+     "type": "select",
+     "default": "screen",
+     "options": [
+      {
+       "value": "screen",
+       "label": "snakesandladders.board_screen"
+      },
+      {
+       "value": "own",
+       "label": "snakesandladders.board_own"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "lang": "fr",
+ "title": "Serpents et échelles",
+ "names": [
+  "serpents et échelles",
+  "le jeu de l'échelle",
+  "jeu des échelles"
+ ],
+ "levels": {},
+ "with": [
+  "avec"
+ ],
+ "and": [
+  "et"
+ ],
+ "names_end": [
+  "sur",
+  "s'il te plaît"
+ ],
+ "own_board": [
+  "sur notre propre plateau",
+  "sur mon propre plateau",
+  "notre propre plateau",
+  "sur un vrai plateau"
+ ],
+ "screen_board": [
+  "à l'écran",
+  "sur ton plateau"
+ ],
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est-ce que je dis"
+ ],
+ "status_q": [
+  "où on en est",
+  "le score",
+  "statut",
+  "qui mène"
+ ],
+ "repeat": [
+  "répète",
+  "redis-le",
+  "c'est à qui",
+  "qu'est-ce qui s'est passé"
+ ],
+ "roll": [
+  "lance",
+  "lance le dé",
+  "lance pour moi",
+  "jette",
+  "à moi"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_heading": "Règles",
+ "rules_page": [
+  "Chacun a un pion sur la case 0 ; Emkay joue aussi. À tour de rôle, lance un dé et avance d'autant de cases.",
+  "Au pied d'une échelle : grimpe. Sur la tête d'un serpent : glisse jusqu'à sa queue.",
+  "Un six donne un autre lancer. Le premier sur 100 gagne - si tu fais trop, tu repars en arrière depuis 100.",
+  "Dis lance, et Emkay lance pour toi - ou lance un vrai dé et dis le nombre : j'ai fait 4.",
+  "Sur votre propre plateau, dont Emkay ne connaît pas les serpents et les échelles : déplacez les pions vous-mêmes et dites à Emkay où chacun arrive."
+ ],
+ "say": {
+  "intro": "Bienvenue à Serpents et échelles !",
+  "welcome_back": "Bon retour à Serpents et échelles.",
+  "bye": "La partie est sauvegardée. Dis joue à serpents et échelles pour continuer.",
+  "list": "{items} et {last}",
+  "none": "personne",
+  "intro_rules": "Lance le dé et avance - en haut des échelles, en bas des serpents, et le premier sur 100 gagne. Dis lance, ou lance un vrai dé et dis le nombre.",
+  "intro_own": "On joue sur votre propre plateau, donc je ne connais pas ses serpents et ses échelles : après chaque lancer, dites-moi où arrive le pion.",
+  "players": "Jouent : {names}.",
+  "turn_you": "À toi - dis lance.",
+  "turn_you_own": "À toi - lance, et dis le nombre.",
+  "turn_name": "C'est au tour de {name} - dis lance.",
+  "turn_name_own": "C'est au tour de {name} - lance, et dis le nombre.",
+  "you_roll": "Tu as fait {n} et tu vas de {frm} à {to}.",
+  "name_rolls": "{name} a fait {n} et va de {frm} à {to}.",
+  "i_roll": "Je fais {n} et je vais de {frm} à {to}.",
+  "ladder": "Une échelle - on monte à {to} !",
+  "snake": "Un serpent - on descend à {to}.",
+  "bounce": "Trop loin - retour à {to}.",
+  "six": "Un six - relance !",
+  "i_six": "Un six - je relance.",
+  "i_roll_own": "Je fais {n}. Avance mon pion de {n}, et dis-moi où il arrive.",
+  "where_did_you_end": "Avance de {n} - où arrive le pion ?",
+  "noted": "{name} est sur {pos}.",
+  "me": "moi",
+  "start": "le départ",
+  "on": "{name} sur {pos}",
+  "positions": "{items}.",
+  "you_win": "Tu es sur 100 - tu gagnes ! Bien joué ! Dis nouvelle partie pour en refaire une.",
+  "name_wins": "{name} est sur 100 - {name} gagne ! Bien joué ! Dis nouvelle partie pour en refaire une.",
+  "i_win": "Je suis sur 100 - je gagne ! Belle partie ! Dis nouvelle partie pour en refaire une.",
+  "say_roll": "Dis lance, ou le nombre que tu as fait.",
+  "say_where": "Dis la case où le pion est arrivé.",
+  "help": "Dis lance et je lance pour toi - ou lance un vrai dé et dis le nombre. Demande où en est chacun, ou c'est à qui.",
+  "help_own": "Lance, dis le nombre, avance le pion sur votre plateau, et dis-moi où il arrive. Quand je lance, avance mon pion et dis-moi où il arrive. Demande où en est chacun, ou c'est à qui."
+ },
+ "panel": {
+  "you": "Toi",
+  "emkay": "Emkay",
+  "wins": "{name} gagne !",
+  "rolled": "Lancé : {n}"
+ },
+ "store": {
+  "name": "Serpents et échelles",
+  "description": "Serpents et échelles avec Emkay, à la voix - pour toute la famille. \"Joue à serpents et échelles avec Sonia et papa\" : chacun a un pion, et Emkay joue aussi. Dis lance, ou le nombre fait avec un vrai dé. Emkay déplace les pions, en haut des échelles et en bas des serpents. Sur votre propre plateau, dites à Emkay où arrivent les pions. Dis \"joue à serpents et échelles\".",
+  "examples": [
+   "joue à serpents et échelles avec Sonia et papa",
+   "lance",
+   "j'ai fait 4",
+   "où on en est",
+   "c'est à qui",
+   "joue à serpents et échelles sur notre propre plateau",
+   "montre les règles"
+  ]
+ },
+ "cp": {
+  "title": "Serpents et échelles",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "where": "Où en est chacun",
+  "board_kind": "Plateau"
+ },
+ "cp_board": {
+  "label": "Plateau",
+  "screen": "Le plateau d'Emkay à l'écran",
+  "own": "Votre propre plateau - vous dites à Emkay où arrivent les pions"
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "lang": "gl",
+ "title": "Serpes e escaleiras",
+ "names": [
+  "serpes e escaleiras",
+  "escaleiras e serpes",
+  "o xogo das escaleiras"
+ ],
+ "levels": {},
+ "with": [
+  "con"
+ ],
+ "and": [
+  "e"
+ ],
+ "names_end": [
+  "no",
+  "por favor"
+ ],
+ "own_board": [
+  "no noso propio taboleiro",
+  "no meu propio taboleiro",
+  "o noso propio taboleiro",
+  "nun taboleiro de verdade"
+ ],
+ "screen_board": [
+  "na pantalla",
+  "no teu taboleiro"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que dicir"
+ ],
+ "status_q": [
+  "onde estamos",
+  "marcador",
+  "estado",
+  "quen vai gañando"
+ ],
+ "repeat": [
+  "repite",
+  "dio outra vez",
+  "a quen lle toca",
+  "que pasou"
+ ],
+ "roll": [
+  "tira",
+  "tira o dado",
+  "tira por min",
+  "lanza",
+  "tócame"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo"
+ ],
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Cada un ten unha ficha na casa 0; Emkay tamén xoga. Por quendas, tira un dado e avanza esas casas.",
+  "Se caes ao pé dunha escaleira: sube. Se caes na cabeza dunha serpe: baixa ata o rabo.",
+  "Un seis dá outra tirada. O primeiro en chegar ao 100 gaña - se sacas de máis, rebotas desde o 100.",
+  "Di tira, e Emkay tira por ti - ou tira un dado de verdade e di o número: saquei un 4.",
+  "No voso propio taboleiro, cuxas serpes e escaleiras Emkay non coñece: movede vós as fichas e dicídelle a Emkay onde remata cada unha."
+ ],
+ "say": {
+  "intro": "Benvido a Serpes e escaleiras!",
+  "welcome_back": "Benvido de novo a Serpes e escaleiras.",
+  "bye": "A partida está gardada. Di xoga a serpes e escaleiras para continuar.",
+  "list": "{items} e {last}",
+  "none": "ninguén",
+  "intro_rules": "Tira o dado e avanza - arriba polas escaleiras, abaixo polas serpes, e o primeiro no 100 gaña. Di tira, ou tira un dado de verdade e di o número.",
+  "intro_own": "Xogamos no voso propio taboleiro, así que non coñezo as súas serpes e escaleiras: despois de cada tirada, dicídeme onde remata a ficha.",
+  "players": "Xogan: {names}.",
+  "turn_you": "Tócache - di tira.",
+  "turn_you_own": "Tócache - tira, e di o número.",
+  "turn_name": "Tócalle a {name} - di tira.",
+  "turn_name_own": "Tócalle a {name} - tira, e di o número.",
+  "you_roll": "Sacaches {n} e vas do {frm} ao {to}.",
+  "name_rolls": "{name} sacou {n} e vai do {frm} ao {to}.",
+  "i_roll": "Saco {n} e vou do {frm} ao {to}.",
+  "ladder": "Unha escaleira - sobe ata o {to}!",
+  "snake": "Unha serpe - baixa ata o {to}.",
+  "bounce": "Demasiado - volve ao {to}.",
+  "six": "Un seis - tira outra vez!",
+  "i_six": "Un seis - tiro outra vez.",
+  "i_roll_own": "Saco {n}. Move a miña ficha {n}, e dime onde remata.",
+  "where_did_you_end": "Avanza {n} - onde remata a ficha?",
+  "noted": "{name} está no {pos}.",
+  "me": "eu",
+  "start": "a saída",
+  "on": "{name} no {pos}",
+  "positions": "{items}.",
+  "you_win": "Estás no 100 - gañas ti! Ben xogado! Di xogo novo para outra.",
+  "name_wins": "{name} está no 100 - gaña {name}! Ben xogado! Di xogo novo para outra.",
+  "i_win": "Estou no 100 - gaño eu! Boa partida! Di xogo novo para outra.",
+  "say_roll": "Di tira, ou o número que sacaches.",
+  "say_where": "Di a casa onde rematou a ficha.",
+  "help": "Di tira e tiro por ti - ou tira un dado de verdade e di o número. Pregunta onde está cada un, ou a quen lle toca.",
+  "help_own": "Tira, di o número, move a ficha no voso taboleiro, e dime onde remata. Cando tiro eu, move a miña ficha e dime onde remata. Pregunta onde está cada un, ou a quen lle toca."
+ },
+ "panel": {
+  "you": "Ti",
+  "emkay": "Emkay",
+  "wins": "Gaña {name}!",
+  "rolled": "Saíu {n}"
+ },
+ "store": {
+  "name": "Serpes e escaleiras",
+  "description": "Serpes e escaleiras con Emkay coa voz - para toda a familia. \"Xoga a serpes e escaleiras con Sonia e papá\": cada un ten unha ficha, e Emkay tamén xoga. Di tira, ou o número que sacaches cun dado de verdade. Emkay move as fichas, arriba polas escaleiras e abaixo polas serpes. No voso propio taboleiro, dicídelle a Emkay onde rematan as fichas. Di \"xoga a serpes e escaleiras\".",
+  "examples": [
+   "xoga a serpes e escaleiras con Sonia e papá",
+   "tira",
+   "saquei un 4",
+   "onde estamos",
+   "a quen lle toca",
+   "xoga a serpes e escaleiras no noso propio taboleiro",
+   "amosa as regras"
+  ]
+ },
+ "cp": {
+  "title": "Serpes e escaleiras",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "where": "Onde está cada un",
+  "board_kind": "Taboleiro"
+ },
+ "cp_board": {
+  "label": "Taboleiro",
+  "screen": "O taboleiro de Emkay na pantalla",
+  "own": "O voso propio taboleiro - dicídelle a Emkay onde rematan as fichas"
+ }
+}

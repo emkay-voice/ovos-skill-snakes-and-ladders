@@ -1,0 +1,160 @@
+{
+ "lang": "ca",
+ "title": "Serps i escales",
+ "names": [
+  "serps i escales",
+  "escales i serps",
+  "el joc de les escales"
+ ],
+ "levels": {},
+ "with": [
+  "amb"
+ ],
+ "and": [
+  "i"
+ ],
+ "names_end": [
+  "al",
+  "si us plau"
+ ],
+ "own_board": [
+  "al nostre tauler",
+  "al meu tauler",
+  "el nostre tauler",
+  "en un tauler de veritat"
+ ],
+ "screen_board": [
+  "a la pantalla",
+  "al teu tauler"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de dir"
+ ],
+ "status_q": [
+  "on som",
+  "marcador",
+  "estat",
+  "qui va guanyant"
+ ],
+ "repeat": [
+  "repeteix",
+  "torna-ho a dir",
+  "a qui li toca",
+  "què ha passat"
+ ],
+ "roll": [
+  "tira",
+  "tira el dau",
+  "tira per mi",
+  "llança",
+  "em toca"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou"
+ ],
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_heading": "Regles",
+ "rules_page": [
+  "Cadascú té una fitxa a la casella 0; l'Emkay també juga. Per torns, tira un dau i avança aquestes caselles.",
+  "Si caus al peu d'una escala: puja. Si caus al cap d'una serp: baixa fins a la cua.",
+  "Un sis dona una altra tirada. El primer a arribar al 100 guanya - si en treus massa, rebots des del 100.",
+  "Digues tira, i l'Emkay tira per tu - o tira un dau de veritat i digues el número: he tret un 4.",
+  "Al vostre tauler, del qual l'Emkay no coneix les serps i les escales: moveu vosaltres les fitxes i digueu a l'Emkay on acaba cadascuna."
+ ],
+ "say": {
+  "intro": "Benvingut a Serps i escales!",
+  "welcome_back": "Benvingut de nou a Serps i escales.",
+  "bye": "La partida està desada. Digues juga a serps i escales per continuar.",
+  "list": "{items} i {last}",
+  "none": "ningú",
+  "intro_rules": "Tira el dau i avança - amunt per les escales, avall per les serps, i el primer al 100 guanya. Digues tira, o tira un dau de veritat i digues el número.",
+  "intro_own": "Juguem al vostre tauler, així que no en conec les serps i les escales: després de cada tirada, digueu-me on acaba la fitxa.",
+  "players": "Juguen: {names}.",
+  "turn_you": "Et toca - digues tira.",
+  "turn_you_own": "Et toca - tira, i digues el número.",
+  "turn_name": "Li toca a {name} - digues tira.",
+  "turn_name_own": "Li toca a {name} - tira, i digues el número.",
+  "you_roll": "Has tret {n} i vas del {frm} al {to}.",
+  "name_rolls": "{name} ha tret {n} i va del {frm} al {to}.",
+  "i_roll": "Trec {n} i vaig del {frm} al {to}.",
+  "ladder": "Una escala - amunt fins al {to}!",
+  "snake": "Una serp - avall fins al {to}.",
+  "bounce": "Massa - torna al {to}.",
+  "six": "Un sis - torna a tirar!",
+  "i_six": "Un sis - torno a tirar.",
+  "i_roll_own": "Trec {n}. Mou la meva fitxa {n}, i digues-me on acaba.",
+  "where_did_you_end": "Avança {n} - on acaba la fitxa?",
+  "noted": "{name} és al {pos}.",
+  "me": "jo",
+  "start": "la sortida",
+  "on": "{name} al {pos}",
+  "positions": "{items}.",
+  "you_win": "Ets al 100 - guanyes tu! Ben jugat! Digues joc nou per una altra.",
+  "name_wins": "{name} és al 100 - guanya {name}! Ben jugat! Digues joc nou per una altra.",
+  "i_win": "Soc al 100 - guanyo jo! Bona partida! Digues joc nou per una altra.",
+  "say_roll": "Digues tira, o el número que has tret.",
+  "say_where": "Digues la casella on ha acabat la fitxa.",
+  "help": "Digues tira i tiro per tu - o tira un dau de veritat i digues el número. Pregunta on és cadascú, o a qui li toca.",
+  "help_own": "Tira, digues el número, mou la fitxa al vostre tauler, i digues-me on acaba. Quan tiro jo, mou la meva fitxa i digues-me on acaba. Pregunta on és cadascú, o a qui li toca."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "wins": "Guanya {name}!",
+  "rolled": "Ha sortit {n}"
+ },
+ "store": {
+  "name": "Serps i escales",
+  "description": "Serps i escales amb l'Emkay amb la veu - per a tota la família. \"Juga a serps i escales amb la Sonia i el papa\": cadascú té una fitxa, i l'Emkay també juga. Digues tira, o el número que has tret amb un dau de veritat. L'Emkay mou les fitxes, amunt per les escales i avall per les serps. Al vostre tauler, digueu a l'Emkay on acaben les fitxes. Digues \"juga a serps i escales\".",
+  "examples": [
+   "juga a serps i escales amb Sonia i papa",
+   "tira",
+   "he tret un 4",
+   "on som",
+   "a qui li toca",
+   "juga a serps i escales al nostre tauler",
+   "mostra les regles"
+  ]
+ },
+ "cp": {
+  "title": "Serps i escales",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "where": "On és cadascú",
+  "board_kind": "Tauler"
+ },
+ "cp_board": {
+  "label": "Tauler",
+  "screen": "El tauler de l'Emkay a la pantalla",
+  "own": "El vostre tauler - digueu a l'Emkay on acaben les fitxes"
+ }
+}

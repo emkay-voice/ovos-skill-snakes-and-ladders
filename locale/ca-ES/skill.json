@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Serps i escales",
+  "description": "Serps i escales amb l'Emkay amb la veu - per a tota la família. \"Juga a serps i escales amb la Sonia i el papa\": cadascú té una fitxa, i l'Emkay també juga. Digues tira, o el número que has tret amb un dau de veritat. L'Emkay mou les fitxes, amunt per les escales i avall per les serps. Al vostre tauler, digueu a l'Emkay on acaben les fitxes. Digues \"juga a serps i escales\".",
+  "examples": [
+    "juga a serps i escales amb Sonia i papa",
+    "tira",
+    "he tret un 4",
+    "on som",
+    "a qui li toca",
+    "juga a serps i escales al nostre tauler",
+    "mostra les regles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

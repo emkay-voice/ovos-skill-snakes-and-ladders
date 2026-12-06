@@ -1,0 +1,22 @@
+{
+ "snakesandladders.title": "Ormar och stegar",
+ "snakesandladders.game": "Spelet",
+ "snakesandladders.none": "Inget sparat spel – säg spela för att starta ett.",
+ "snakesandladders.playing": "Spelet pågår nu.",
+ "snakesandladders.play": "Spela på enheten",
+ "snakesandladders.started": "Det startar på enheten.",
+ "snakesandladders.reset": "Börja om",
+ "snakesandladders.was_reset": "Det sparade spelet är borta.",
+ "snakesandladders.confirm_reset": "Släng det sparade spelet?",
+ "snakesandladders.stop": "Stoppa spelet",
+ "snakesandladders.settings": "Inställningar",
+ "snakesandladders.pictures": "Visa bilder",
+ "snakesandladders.layout": "Skärmens riktning",
+ "snakesandladders.layout_auto": "Som skärmen står",
+ "snakesandladders.layout_portrait": "Stående",
+ "snakesandladders.layout_landscape": "Liggande",
+ "snakesandladders.where": "Var alla står",
+ "snakesandladders.board_kind": "Bräde",
+ "snakesandladders.intro": "Ormar och stegar med Emkay med rösten - för hela familjen. \"Spela ormar och stegar med Sonia och pappa\": alla får en pjäs, och Emkay spelar också. Säg slå, eller siffran du slog med en riktig tärning. Emkay flyttar pjäserna, uppför stegarna och nerför ormarna. På ert eget bräde säger ni till Emkay var pjäserna hamnar. Säg \"spela ormar och stegar\".",
+ "snakesandladders.rules": "Regler • Alla har en pjäs på ruta 0; Emkay spelar också. Turas om att slå en tärning och flytta så många rutor. • Landar du vid foten av en stege: klättra upp. Landar du på ett ormhuvud: glid ner till svansen. • En sexa ger ett slag till. Den som först landar på 100 vinner - slår du för mycket studsar du tillbaka från 100. • Säg slå, så slår Emkay åt dig - eller slå en riktig tärning och säg siffran: jag slog 4. • På ert eget bräde, vars ormar och stegar Emkay inte känner: flytta pjäserna själva och säg till Emkay var varje pjäs hamnar."
+}

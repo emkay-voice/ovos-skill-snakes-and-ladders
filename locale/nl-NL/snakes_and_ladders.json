@@ -1,0 +1,160 @@
+{
+ "lang": "nl",
+ "title": "Slangen en ladders",
+ "names": [
+  "slangen en ladders",
+  "het ladderspel",
+  "ladderspel"
+ ],
+ "levels": {},
+ "with": [
+  "met"
+ ],
+ "and": [
+  "en"
+ ],
+ "names_end": [
+  "op",
+  "alsjeblieft"
+ ],
+ "own_board": [
+  "op ons eigen bord",
+  "op mijn eigen bord",
+  "ons eigen bord",
+  "op een echt bord"
+ ],
+ "screen_board": [
+  "op het scherm",
+  "op jouw bord"
+ ],
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik zeggen"
+ ],
+ "status_q": [
+  "waar staan we",
+  "stand",
+  "status",
+  "wie staat voor"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "wie is er aan de beurt",
+  "wat gebeurde er"
+ ],
+ "roll": [
+  "gooi",
+  "gooi de dobbelsteen",
+  "gooi voor mij",
+  "werp",
+  "mijn beurt"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Iedereen heeft een pion op vak 0; Emkay speelt mee. Om de beurt gooi je met één dobbelsteen en zet je zoveel vakken.",
+  "Kom je onderaan een ladder: klim omhoog. Kom je op de kop van een slang: glij omlaag naar de staart.",
+  "Een zes geeft nog een worp. Wie het eerst op 100 komt, wint - gooi je te veel, dan kaats je terug van 100.",
+  "Zeg gooi, dan gooit Emkay voor je - of gooi met een echte dobbelsteen en zeg het getal: ik gooide 4.",
+  "Op jullie eigen bord, waarvan Emkay de slangen en ladders niet kent: zet de pionnen zelf en zeg Emkay waar elke pion eindigt."
+ ],
+ "say": {
+  "intro": "Welkom bij Slangen en ladders!",
+  "welcome_back": "Welkom terug bij Slangen en ladders.",
+  "bye": "Het spel is bewaard. Zeg speel slangen en ladders om verder te gaan.",
+  "list": "{items} en {last}",
+  "none": "niemand",
+  "intro_rules": "Gooi en zet - de ladders op, de slangen af, en wie het eerst op 100 staat, wint. Zeg gooi, of gooi met een echte dobbelsteen en zeg het getal.",
+  "intro_own": "We spelen op jullie eigen bord, dus ik ken de slangen en ladders niet: zeg me na elke worp waar de pion eindigt.",
+  "players": "Er spelen mee: {names}.",
+  "turn_you": "Jouw beurt - zeg gooi.",
+  "turn_you_own": "Jouw beurt - gooi, en zeg het getal.",
+  "turn_name": "{name} is aan de beurt - zeg gooi.",
+  "turn_name_own": "{name} is aan de beurt - gooi, en zeg het getal.",
+  "you_roll": "Je gooide {n} en gaat van {frm} naar {to}.",
+  "name_rolls": "{name} gooide {n} en gaat van {frm} naar {to}.",
+  "i_roll": "Ik gooi {n} en ga van {frm} naar {to}.",
+  "ladder": "Een ladder - omhoog naar {to}!",
+  "snake": "Een slang - omlaag naar {to}.",
+  "bounce": "Te ver - terug naar {to}.",
+  "six": "Een zes - gooi nog eens!",
+  "i_six": "Een zes - ik gooi nog eens.",
+  "i_roll_own": "Ik gooi {n}. Zet mijn pion {n} vakken, en zeg waar hij eindigt.",
+  "where_did_you_end": "Zet {n} vakken - waar eindigt de pion?",
+  "noted": "{name} staat op {pos}.",
+  "me": "ik",
+  "start": "de start",
+  "on": "{name} op {pos}",
+  "positions": "{items}.",
+  "you_win": "Je staat op 100 - jij wint! Goed gespeeld! Zeg nieuw spel voor nog een.",
+  "name_wins": "{name} staat op 100 - {name} wint! Goed gespeeld! Zeg nieuw spel voor nog een.",
+  "i_win": "Ik sta op 100 - ik win! Goed spel! Zeg nieuw spel voor nog een.",
+  "say_roll": "Zeg gooi, of het getal dat je gooide.",
+  "say_where": "Zeg het vak waar de pion eindigde.",
+  "help": "Zeg gooi en ik gooi voor je - of gooi met een echte dobbelsteen en zeg het getal. Vraag waar iedereen staat, of wie er aan de beurt is.",
+  "help_own": "Gooi, zeg het getal, zet de pion op jullie bord, en zeg waar hij eindigt. Als ik gooi, zet dan mijn pion en zeg waar hij eindigt. Vraag waar iedereen staat, of wie er aan de beurt is."
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "wins": "{name} wint!",
+  "rolled": "Gegooid: {n}"
+ },
+ "store": {
+  "name": "Slangen en ladders",
+  "description": "Slangen en ladders met Emkay met je stem - voor het hele gezin. \"Speel slangen en ladders met Sonia en papa\": iedereen krijgt een pion, en Emkay speelt mee. Zeg gooi, of het getal dat je met een echte dobbelsteen gooide. Emkay zet de pionnen, de ladders op en de slangen af. Op jullie eigen bord zeg je Emkay waar de pionnen eindigen. Zeg \"speel slangen en ladders\".",
+  "examples": [
+   "speel slangen en ladders met Sonia en papa",
+   "gooi",
+   "ik gooide 4",
+   "waar staan we",
+   "wie is er aan de beurt",
+   "speel slangen en ladders op ons eigen bord",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Slangen en ladders",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "where": "Waar iedereen staat",
+  "board_kind": "Bord"
+ },
+ "cp_board": {
+  "label": "Bord",
+  "screen": "Emkays bord op het scherm",
+  "own": "Jullie eigen bord - je zegt Emkay waar de pionnen eindigen"
+ }
+}

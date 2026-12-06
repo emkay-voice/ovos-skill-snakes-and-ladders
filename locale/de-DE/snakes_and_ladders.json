@@ -1,0 +1,160 @@
+{
+ "lang": "de",
+ "title": "Leiterspiel",
+ "names": [
+  "leiterspiel",
+  "das leiterspiel",
+  "schlangen und leitern"
+ ],
+ "levels": {},
+ "with": [
+  "mit"
+ ],
+ "and": [
+  "und"
+ ],
+ "names_end": [
+  "auf",
+  "bitte"
+ ],
+ "own_board": [
+  "auf unserem eigenen brett",
+  "auf meinem eigenen brett",
+  "unser eigenes brett",
+  "auf einem echten brett"
+ ],
+ "screen_board": [
+  "auf dem bildschirm",
+  "auf deinem brett"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was soll ich sagen"
+ ],
+ "status_q": [
+  "wo sind wir",
+  "spielstand",
+  "status",
+  "wer führt"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag das nochmal",
+  "wer ist dran",
+  "was ist passiert"
+ ],
+ "roll": [
+  "würfeln",
+  "würfle",
+  "würfle für mich",
+  "wirf",
+  "ich bin dran"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Jeder hat eine Figur auf Feld 0; Emkay spielt mit. Ihr würfelt abwechselnd mit einem Würfel und zieht so viele Felder.",
+  "Landest du unten an einer Leiter: kletter hinauf. Landest du auf einem Schlangenkopf: rutsch hinunter zum Schwanz.",
+  "Eine Sechs gibt einen weiteren Wurf. Wer zuerst auf 100 landet, gewinnt - wirfst du zu viel, prallst du von 100 zurück.",
+  "Sag würfeln, dann würfelt Emkay für dich - oder würfle mit einem echten Würfel und sag die Zahl: ich habe 4 gewürfelt.",
+  "Auf eurem eigenen Brett, dessen Schlangen und Leitern Emkay nicht kennt: zieht die Figuren selbst und sagt Emkay, wo jede landet."
+ ],
+ "say": {
+  "intro": "Willkommen beim Leiterspiel!",
+  "welcome_back": "Willkommen zurück beim Leiterspiel.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele Leiterspiel, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "none": "niemand",
+  "intro_rules": "Würfeln und ziehen - die Leitern hinauf, die Schlangen hinunter, und wer zuerst auf 100 ist, gewinnt. Sag würfeln, oder würfle mit einem echten Würfel und sag die Zahl.",
+  "intro_own": "Wir spielen auf eurem eigenen Brett, also kenne ich seine Schlangen und Leitern nicht: sagt mir nach jedem Wurf, wo die Figur landet.",
+  "players": "Es spielen: {names}.",
+  "turn_you": "Du bist dran - sag würfeln.",
+  "turn_you_own": "Du bist dran - würfle und sag die Zahl.",
+  "turn_name": "{name} ist dran - sag würfeln.",
+  "turn_name_own": "{name} ist dran - würfle und sag die Zahl.",
+  "you_roll": "Du hast {n} gewürfelt und gehst von {frm} auf {to}.",
+  "name_rolls": "{name} hat {n} gewürfelt und geht von {frm} auf {to}.",
+  "i_roll": "Ich würfle {n} und gehe von {frm} auf {to}.",
+  "ladder": "Eine Leiter - hinauf auf {to}!",
+  "snake": "Eine Schlange - hinunter auf {to}.",
+  "bounce": "Zu weit - zurück auf {to}.",
+  "six": "Eine Sechs - noch mal würfeln!",
+  "i_six": "Eine Sechs - ich würfle noch mal.",
+  "i_roll_own": "Ich würfle {n}. Zieh meine Figur {n} Felder und sag mir, wo sie landet.",
+  "where_did_you_end": "Zieh {n} Felder - wo landet die Figur?",
+  "noted": "{name} steht auf {pos}.",
+  "me": "ich",
+  "start": "dem Start",
+  "on": "{name} auf {pos}",
+  "positions": "{items}.",
+  "you_win": "Du bist auf 100 - du gewinnst! Gut gespielt! Sag neues Spiel für noch eins.",
+  "name_wins": "{name} ist auf 100 - {name} gewinnt! Gut gespielt! Sag neues Spiel für noch eins.",
+  "i_win": "Ich bin auf 100 - ich gewinne! Gutes Spiel! Sag neues Spiel für noch eins.",
+  "say_roll": "Sag würfeln, oder die Zahl, die du gewürfelt hast.",
+  "say_where": "Sag das Feld, auf dem die Figur gelandet ist.",
+  "help": "Sag würfeln, dann würfle ich für dich - oder würfle mit einem echten Würfel und sag die Zahl. Frag, wo alle stehen, oder wer dran ist.",
+  "help_own": "Würfle, sag die Zahl, zieh die Figur auf eurem Brett und sag mir, wo sie landet. Wenn ich würfle, zieh meine Figur und sag mir, wo sie landet. Frag, wo alle stehen, oder wer dran ist."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "wins": "{name} gewinnt!",
+  "rolled": "Gewürfelt: {n}"
+ },
+ "store": {
+  "name": "Leiterspiel",
+  "description": "Das Leiterspiel mit Emkay per Stimme - für die ganze Familie. \"Spiele Leiterspiel mit Sonia und Papa\": alle bekommen eine Figur, und Emkay spielt mit. Sag würfeln, oder die Zahl, die du mit einem echten Würfel gewürfelt hast. Emkay zieht die Figuren, die Leitern hinauf und die Schlangen hinunter. Auf eurem eigenen Brett sagt ihr Emkay, wo die Figuren landen. Sag \"spiele Leiterspiel\".",
+  "examples": [
+   "spiele Leiterspiel mit Sonia und Papa",
+   "würfeln",
+   "ich habe 4 gewürfelt",
+   "wo sind wir",
+   "wer ist dran",
+   "spiele Leiterspiel auf unserem eigenen Brett",
+   "zeig die Regeln"
+  ]
+ },
+ "cp": {
+  "title": "Leiterspiel",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "where": "Wo alle stehen",
+  "board_kind": "Brett"
+ },
+ "cp_board": {
+  "label": "Brett",
+  "screen": "Emkays Brett auf dem Bildschirm",
+  "own": "Euer eigenes Brett - ihr sagt Emkay, wo die Figuren landen"
+ }
+}

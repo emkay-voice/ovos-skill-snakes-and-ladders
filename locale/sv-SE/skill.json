@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ormar och stegar",
+  "description": "Ormar och stegar med Emkay med rösten - för hela familjen. \"Spela ormar och stegar med Sonia och pappa\": alla får en pjäs, och Emkay spelar också. Säg slå, eller siffran du slog med en riktig tärning. Emkay flyttar pjäserna, uppför stegarna och nerför ormarna. På ert eget bräde säger ni till Emkay var pjäserna hamnar. Säg \"spela ormar och stegar\".",
+  "examples": [
+    "spela ormar och stegar med Sonia och pappa",
+    "slå",
+    "jag slog 4",
+    "var är vi",
+    "vems tur är det",
+    "spela ormar och stegar på vårt eget bräde",
+    "visa reglerna"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

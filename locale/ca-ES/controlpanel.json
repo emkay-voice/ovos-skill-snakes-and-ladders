@@ -1,0 +1,22 @@
+{
+ "snakesandladders.title": "Serps i escales",
+ "snakesandladders.game": "La partida",
+ "snakesandladders.none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+ "snakesandladders.playing": "La partida està en curs.",
+ "snakesandladders.play": "Juga al dispositiu",
+ "snakesandladders.started": "Comença al dispositiu.",
+ "snakesandladders.reset": "Torna a començar",
+ "snakesandladders.was_reset": "La partida desada s'ha esborrat.",
+ "snakesandladders.confirm_reset": "Esborrar la partida desada?",
+ "snakesandladders.stop": "Para la partida",
+ "snakesandladders.settings": "Configuració",
+ "snakesandladders.pictures": "Mostra imatges",
+ "snakesandladders.layout": "Orientació de la pantalla",
+ "snakesandladders.layout_auto": "Segons la pantalla",
+ "snakesandladders.layout_portrait": "Vertical",
+ "snakesandladders.layout_landscape": "Horitzontal",
+ "snakesandladders.where": "On és cadascú",
+ "snakesandladders.board_kind": "Tauler",
+ "snakesandladders.intro": "Serps i escales amb l'Emkay amb la veu - per a tota la família. \"Juga a serps i escales amb la Sonia i el papa\": cadascú té una fitxa, i l'Emkay també juga. Digues tira, o el número que has tret amb un dau de veritat. L'Emkay mou les fitxes, amunt per les escales i avall per les serps. Al vostre tauler, digueu a l'Emkay on acaben les fitxes. Digues \"juga a serps i escales\".",
+ "snakesandladders.rules": "Regles • Cadascú té una fitxa a la casella 0; l'Emkay també juga. Per torns, tira un dau i avança aquestes caselles. • Si caus al peu d'una escala: puja. Si caus al cap d'una serp: baixa fins a la cua. • Un sis dona una altra tirada. El primer a arribar al 100 guanya - si en treus massa, rebots des del 100. • Digues tira, i l'Emkay tira per tu - o tira un dau de veritat i digues el número: he tret un 4. • Al vostre tauler, del qual l'Emkay no coneix les serps i les escales: moveu vosaltres les fitxes i digueu a l'Emkay on acaba cadascuna."
+}

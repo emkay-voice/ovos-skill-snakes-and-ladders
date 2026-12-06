@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Snakes and Ladders",
+  "description": "Snakes and ladders with Emkay, by voice - for the whole family. \"Play snakes and ladders with Sonia and dad\": everyone gets a piece, and Emkay plays too. Say roll, or the number you rolled on a real die. Emkay moves the pieces, up the ladders and down the snakes. On your own board, tell Emkay where each piece ends. Say \"play snakes and ladders\".",
+  "examples": [
+    "play snakes and ladders with Sonia and dad",
+    "roll",
+    "I rolled 4",
+    "where are we",
+    "whose turn is it",
+    "play snakes and ladders on our own board",
+    "show the rules"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

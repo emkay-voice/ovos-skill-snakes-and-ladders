@@ -1,0 +1,160 @@
+{
+ "lang": "sv",
+ "title": "Ormar och stegar",
+ "names": [
+  "ormar och stegar",
+  "stegspelet",
+  "stegespel"
+ ],
+ "levels": {},
+ "with": [
+  "med"
+ ],
+ "and": [
+  "och"
+ ],
+ "names_end": [
+  "på",
+  "tack"
+ ],
+ "own_board": [
+  "på vårt eget bräde",
+  "på mitt eget bräde",
+  "vårt eget bräde",
+  "på ett riktigt bräde"
+ ],
+ "screen_board": [
+  "på skärmen",
+  "på ditt bräde"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag säga"
+ ],
+ "status_q": [
+  "var är vi",
+  "ställningen",
+  "status",
+  "vem leder"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "vems tur är det",
+  "vad hände"
+ ],
+ "roll": [
+  "slå",
+  "slå tärningen",
+  "slå för mig",
+  "kasta",
+  "min tur"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Alla har en pjäs på ruta 0; Emkay spelar också. Turas om att slå en tärning och flytta så många rutor.",
+  "Landar du vid foten av en stege: klättra upp. Landar du på ett ormhuvud: glid ner till svansen.",
+  "En sexa ger ett slag till. Den som först landar på 100 vinner - slår du för mycket studsar du tillbaka från 100.",
+  "Säg slå, så slår Emkay åt dig - eller slå en riktig tärning och säg siffran: jag slog 4.",
+  "På ert eget bräde, vars ormar och stegar Emkay inte känner: flytta pjäserna själva och säg till Emkay var varje pjäs hamnar."
+ ],
+ "say": {
+  "intro": "Välkommen till Ormar och stegar!",
+  "welcome_back": "Välkommen tillbaka till Ormar och stegar.",
+  "bye": "Spelet är sparat. Säg spela ormar och stegar för att fortsätta.",
+  "list": "{items} och {last}",
+  "none": "ingen",
+  "intro_rules": "Slå tärningen och flytta - uppför stegarna, nerför ormarna, och den som först är på 100 vinner. Säg slå, eller slå en riktig tärning och säg siffran.",
+  "intro_own": "Vi spelar på ert eget bräde, så jag känner inte dess ormar och stegar: säg efter varje slag var pjäsen hamnar.",
+  "players": "Med i spelet: {names}.",
+  "turn_you": "Din tur - säg slå.",
+  "turn_you_own": "Din tur - slå, och säg siffran.",
+  "turn_name": "Nu är det {name}s tur - säg slå.",
+  "turn_name_own": "Nu är det {name}s tur - slå, och säg siffran.",
+  "you_roll": "Du slog {n} och går från {frm} till {to}.",
+  "name_rolls": "{name} slog {n} och går från {frm} till {to}.",
+  "i_roll": "Jag slår {n} och går från {frm} till {to}.",
+  "ladder": "En stege - upp till {to}!",
+  "snake": "En orm - ner till {to}.",
+  "bounce": "För långt - tillbaka till {to}.",
+  "six": "En sexa - slå igen!",
+  "i_six": "En sexa - jag slår igen.",
+  "i_roll_own": "Jag slår {n}. Flytta min pjäs {n} och säg var den hamnar.",
+  "where_did_you_end": "Flytta {n} - var hamnar pjäsen?",
+  "noted": "{name} står på {pos}.",
+  "me": "jag",
+  "start": "start",
+  "on": "{name} på {pos}",
+  "positions": "{items}.",
+  "you_win": "Du står på 100 - du vinner! Bra spelat! Säg nytt spel för ett till.",
+  "name_wins": "{name} står på 100 - {name} vinner! Bra spelat! Säg nytt spel för ett till.",
+  "i_win": "Jag står på 100 - jag vinner! Bra spel! Säg nytt spel för ett till.",
+  "say_roll": "Säg slå, eller siffran du slog.",
+  "say_where": "Säg rutan där pjäsen hamnade.",
+  "help": "Säg slå så slår jag åt dig - eller slå en riktig tärning och säg siffran. Fråga var alla står, eller vems tur det är.",
+  "help_own": "Slå, säg siffran, flytta pjäsen på ert bräde, och säg var den hamnar. När jag slår, flytta min pjäs och säg var den hamnar. Fråga var alla står, eller vems tur det är."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "wins": "{name} vinner!",
+  "rolled": "Slog {n}"
+ },
+ "store": {
+  "name": "Ormar och stegar",
+  "description": "Ormar och stegar med Emkay med rösten - för hela familjen. \"Spela ormar och stegar med Sonia och pappa\": alla får en pjäs, och Emkay spelar också. Säg slå, eller siffran du slog med en riktig tärning. Emkay flyttar pjäserna, uppför stegarna och nerför ormarna. På ert eget bräde säger ni till Emkay var pjäserna hamnar. Säg \"spela ormar och stegar\".",
+  "examples": [
+   "spela ormar och stegar med Sonia och pappa",
+   "slå",
+   "jag slog 4",
+   "var är vi",
+   "vems tur är det",
+   "spela ormar och stegar på vårt eget bräde",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Ormar och stegar",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "where": "Var alla står",
+  "board_kind": "Bräde"
+ },
+ "cp_board": {
+  "label": "Bräde",
+  "screen": "Emkays bräde på skärmen",
+  "own": "Ert eget bräde - ni säger till Emkay var pjäserna hamnar"
+ }
+}

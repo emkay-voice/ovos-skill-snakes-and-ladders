@@ -1,0 +1,22 @@
+{
+ "snakesandladders.title": "Cobras e escadas",
+ "snakesandladders.game": "O jogo",
+ "snakesandladders.none": "Nenhum jogo guardado – diz jogar para começar um.",
+ "snakesandladders.playing": "O jogo está a decorrer.",
+ "snakesandladders.play": "Jogar no dispositivo",
+ "snakesandladders.started": "Começa no dispositivo.",
+ "snakesandladders.reset": "Começar de novo",
+ "snakesandladders.was_reset": "O jogo guardado foi apagado.",
+ "snakesandladders.confirm_reset": "Apagar o jogo guardado?",
+ "snakesandladders.stop": "Parar o jogo",
+ "snakesandladders.settings": "Definições",
+ "snakesandladders.pictures": "Mostrar imagens",
+ "snakesandladders.layout": "Orientação do ecrã",
+ "snakesandladders.layout_auto": "Como o ecrã está",
+ "snakesandladders.layout_portrait": "Retrato",
+ "snakesandladders.layout_landscape": "Paisagem",
+ "snakesandladders.where": "Onde está cada um",
+ "snakesandladders.board_kind": "Tabuleiro",
+ "snakesandladders.intro": "Cobras e escadas com a Emkay pela voz - para a família toda. \"Jogar cobras e escadas com a Sonia e o pai\": cada um tem uma peça, e a Emkay também joga. Diz lança, ou o número que tiraste num dado a sério. A Emkay anda com as peças, a subir as escadas e a descer as cobras. No vosso próprio tabuleiro, digam à Emkay onde ficam as peças. Diz \"jogar cobras e escadas\".",
+ "snakesandladders.rules": "Regras • Cada um tem uma peça na casa 0; a Emkay também joga. À vez, lança-se um dado e anda-se esse número de casas. • Calhaste no pé de uma escada: sobe. Calhaste na cabeça de uma cobra: escorrega até à cauda. • Um seis dá outro lançamento. O primeiro a chegar ao 100 ganha - se tirares demais, voltas para trás a partir do 100. • Diz lança, e a Emkay lança por ti - ou lança um dado a sério e diz o número: tirei 4. • No vosso próprio tabuleiro, cujas cobras e escadas a Emkay não conhece: mexam as peças vocês e digam à Emkay onde cada uma fica."
+}

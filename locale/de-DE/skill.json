@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Leiterspiel",
+  "description": "Das Leiterspiel mit Emkay per Stimme - für die ganze Familie. \"Spiele Leiterspiel mit Sonia und Papa\": alle bekommen eine Figur, und Emkay spielt mit. Sag würfeln, oder die Zahl, die du mit einem echten Würfel gewürfelt hast. Emkay zieht die Figuren, die Leitern hinauf und die Schlangen hinunter. Auf eurem eigenen Brett sagt ihr Emkay, wo die Figuren landen. Sag \"spiele Leiterspiel\".",
+  "examples": [
+    "spiele Leiterspiel mit Sonia und Papa",
+    "würfeln",
+    "ich habe 4 gewürfelt",
+    "wo sind wir",
+    "wer ist dran",
+    "spiele Leiterspiel auf unserem eigenen Brett",
+    "zeig die Regeln"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

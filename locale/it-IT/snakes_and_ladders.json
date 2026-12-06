@@ -1,0 +1,160 @@
+{
+ "lang": "it",
+ "title": "Scale e serpenti",
+ "names": [
+  "scale e serpenti",
+  "serpenti e scale",
+  "il gioco delle scale"
+ ],
+ "levels": {},
+ "with": [
+  "con"
+ ],
+ "and": [
+  "e"
+ ],
+ "names_end": [
+  "sul",
+  "per favore"
+ ],
+ "own_board": [
+  "sul nostro tabellone",
+  "sul mio tabellone",
+  "il nostro tabellone",
+  "su un tabellone vero"
+ ],
+ "screen_board": [
+  "sullo schermo",
+  "sul tuo tabellone"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo dire"
+ ],
+ "status_q": [
+  "dove siamo",
+  "punteggio",
+  "stato",
+  "chi è in testa"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "a chi tocca",
+  "cosa è successo"
+ ],
+ "roll": [
+  "tira",
+  "tira il dado",
+  "tira per me",
+  "lancia",
+  "tocca a me"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Ognuno ha una pedina sulla casella 0; anche Emkay gioca. A turno si tira un dado e si avanza di tante caselle.",
+  "Se arrivi ai piedi di una scala: sali. Se arrivi sulla testa di un serpente: scivola giù fino alla coda.",
+  "Un sei dà un altro tiro. Il primo ad arrivare a 100 vince - se tiri troppo, rimbalzi indietro da 100.",
+  "Di' tira, ed Emkay tira per te - o tira un dado vero e di' il numero: ho fatto 4.",
+  "Sul vostro tabellone, di cui Emkay non conosce serpenti e scale: muovete voi le pedine e dite a Emkay dove arriva ognuna."
+ ],
+ "say": {
+  "intro": "Benvenuto a Scale e serpenti!",
+  "welcome_back": "Bentornato a Scale e serpenti.",
+  "bye": "La partita è salvata. Di' gioca a scale e serpenti per continuare.",
+  "list": "{items} e {last}",
+  "none": "nessuno",
+  "intro_rules": "Tira il dado e avanza - su per le scale, giù per i serpenti, e il primo a 100 vince. Di' tira, o tira un dado vero e di' il numero.",
+  "intro_own": "Giochiamo sul vostro tabellone, quindi non conosco i suoi serpenti e le sue scale: dopo ogni tiro, ditemi dove arriva la pedina.",
+  "players": "Giocano: {names}.",
+  "turn_you": "Tocca a te - di' tira.",
+  "turn_you_own": "Tocca a te - tira, e di' il numero.",
+  "turn_name": "Tocca a {name} - di' tira.",
+  "turn_name_own": "Tocca a {name} - tira, e di' il numero.",
+  "you_roll": "Hai fatto {n} e vai da {frm} a {to}.",
+  "name_rolls": "{name} ha fatto {n} e va da {frm} a {to}.",
+  "i_roll": "Faccio {n} e vado da {frm} a {to}.",
+  "ladder": "Una scala - su fino a {to}!",
+  "snake": "Un serpente - giù fino a {to}.",
+  "bounce": "Troppo - indietro fino a {to}.",
+  "six": "Un sei - tira ancora!",
+  "i_six": "Un sei - tiro ancora.",
+  "i_roll_own": "Faccio {n}. Muovi la mia pedina di {n}, e dimmi dove arriva.",
+  "where_did_you_end": "Avanza di {n} - dove arriva la pedina?",
+  "noted": "{name} è sul {pos}.",
+  "me": "io",
+  "start": "la partenza",
+  "on": "{name} sul {pos}",
+  "positions": "{items}.",
+  "you_win": "Sei sul 100 - vinci tu! Ben giocato! Di' nuova partita per un'altra.",
+  "name_wins": "{name} è sul 100 - vince {name}! Ben giocato! Di' nuova partita per un'altra.",
+  "i_win": "Sono sul 100 - vinco io! Bella partita! Di' nuova partita per un'altra.",
+  "say_roll": "Di' tira, o il numero che hai fatto.",
+  "say_where": "Di' la casella dove è arrivata la pedina.",
+  "help": "Di' tira e tiro per te - o tira un dado vero e di' il numero. Chiedi dove sono tutti, o a chi tocca.",
+  "help_own": "Tira, di' il numero, muovi la pedina sul vostro tabellone, e dimmi dove arriva. Quando tiro io, muovi la mia pedina e dimmi dove arriva. Chiedi dove sono tutti, o a chi tocca."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "wins": "Vince {name}!",
+  "rolled": "Uscito {n}"
+ },
+ "store": {
+  "name": "Scale e serpenti",
+  "description": "Scale e serpenti con Emkay con la voce - per tutta la famiglia. \"Gioca a scale e serpenti con Sonia e papà\": ognuno ha una pedina, e anche Emkay gioca. Di' tira, o il numero fatto con un dado vero. Emkay muove le pedine, su per le scale e giù per i serpenti. Sul vostro tabellone, dite a Emkay dove arrivano le pedine. Di' \"gioca a scale e serpenti\".",
+  "examples": [
+   "gioca a scale e serpenti con Sonia e papà",
+   "tira",
+   "ho fatto 4",
+   "dove siamo",
+   "a chi tocca",
+   "gioca a scale e serpenti sul nostro tabellone",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Scale e serpenti",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "where": "Dove sono tutti",
+  "board_kind": "Tabellone"
+ },
+ "cp_board": {
+  "label": "Tabellone",
+  "screen": "Il tabellone di Emkay sullo schermo",
+  "own": "Il vostro tabellone - dite a Emkay dove arrivano le pedine"
+ }
+}

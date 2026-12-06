@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Slangen en ladders",
+  "description": "Slangen en ladders met Emkay met je stem - voor het hele gezin. \"Speel slangen en ladders met Sonia en papa\": iedereen krijgt een pion, en Emkay speelt mee. Zeg gooi, of het getal dat je met een echte dobbelsteen gooide. Emkay zet de pionnen, de ladders op en de slangen af. Op jullie eigen bord zeg je Emkay waar de pionnen eindigen. Zeg \"speel slangen en ladders\".",
+  "examples": [
+    "speel slangen en ladders met Sonia en papa",
+    "gooi",
+    "ik gooide 4",
+    "waar staan we",
+    "wie is er aan de beurt",
+    "speel slangen en ladders op ons eigen bord",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

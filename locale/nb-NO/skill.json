@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Stigespill",
+  "description": "Stigespill med Emkay med stemmen - for hele familien. \"Spill stigespill med Sonia og pappa\": alle får en brikke, og Emkay spiller også. Si kast, eller tallet du kastet med en ekte terning. Emkay flytter brikkene, opp stigene og ned slangene. På deres eget brett sier dere til Emkay hvor brikkene havner. Si \"spill stigespill\".",
+  "examples": [
+    "spill stigespill med Sonia og pappa",
+    "kast",
+    "jeg kastet 4",
+    "hvor er vi",
+    "hvem sin tur er det",
+    "spill stigespill på vårt eget brett",
+    "vis reglene"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

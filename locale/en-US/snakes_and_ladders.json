@@ -1,0 +1,162 @@
+{
+ "lang": "en",
+ "title": "Snakes and Ladders",
+ "names": [
+  "snakes and ladders",
+  "the ladder game"
+ ],
+ "levels": {},
+ "with": [
+  "with"
+ ],
+ "and": [
+  "and"
+ ],
+ "names_end": [
+  "on",
+  "using",
+  "please"
+ ],
+ "own_board": [
+  "on our own board",
+  "on my own board",
+  "our own board",
+  "my own board",
+  "on a real board"
+ ],
+ "screen_board": [
+  "on the screen",
+  "on your board"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i say"
+ ],
+ "status_q": [
+  "where are we",
+  "score",
+  "status",
+  "who is winning"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "whose turn is it",
+  "what happened"
+ ],
+ "roll": [
+  "roll",
+  "roll the die",
+  "roll for me",
+  "throw",
+  "my turn",
+  "go"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "Everyone has a piece on square 0; Emkay plays too. Take turns to roll one die and move that many squares.",
+  "Land at the foot of a ladder: climb up it. Land on a snake's head: slide down to its tail.",
+  "A six gives another roll. The first to land on 100 wins - roll too much, and you bounce back from 100.",
+  "Say roll, and Emkay rolls for you - or roll a real die and say the number: I rolled 4.",
+  "On your own board, whose snakes and ladders Emkay does not know: move the pieces yourself and tell Emkay where each one ends."
+ ],
+ "say": {
+  "intro": "Welcome to Snakes and Ladders!",
+  "welcome_back": "Welcome back to Snakes and Ladders.",
+  "bye": "The game is saved. Say play snakes and ladders to go on.",
+  "list": "{items} and {last}",
+  "none": "nobody",
+  "intro_rules": "Roll the die and move - up the ladders, down the snakes, and the first on 100 wins. Say roll, or roll a real die and say the number.",
+  "intro_own": "We play on your own board, so I do not know its snakes and ladders: after each roll, tell me where the piece ends.",
+  "players": "Playing: {names}.",
+  "turn_you": "Your turn - say roll.",
+  "turn_you_own": "Your turn - roll, and say the number.",
+  "turn_name": "{name}'s turn - say roll.",
+  "turn_name_own": "{name}'s turn - roll, and say the number.",
+  "you_roll": "You rolled {n} and go from {frm} to {to}.",
+  "name_rolls": "{name} rolled {n} and goes from {frm} to {to}.",
+  "i_roll": "I roll {n} and go from {frm} to {to}.",
+  "ladder": "A ladder - up to {to}!",
+  "snake": "A snake - down to {to}.",
+  "bounce": "Too far - back to {to}.",
+  "six": "A six - roll again!",
+  "i_six": "A six - I roll again.",
+  "i_roll_own": "I roll {n}. Move my piece {n}, and tell me where it ends.",
+  "where_did_you_end": "Move {n} - where does the piece end?",
+  "noted": "{name} on {pos}.",
+  "me": "me",
+  "start": "the start",
+  "on": "{name} on {pos}",
+  "positions": "{items}.",
+  "you_win": "You are on 100 - you win! Well played! Say new game for another.",
+  "name_wins": "{name} is on 100 - {name} wins! Well played! Say new game for another.",
+  "i_win": "I am on 100 - I win! Good game! Say new game for another.",
+  "say_roll": "Say roll, or the number you rolled.",
+  "say_where": "Say the square the piece ended on.",
+  "help": "Say roll and I roll for you - or roll a real die and say the number. Ask where everyone is, or whose turn it is.",
+  "help_own": "Roll, say the number, move the piece on your board, and tell me where it ends. When I roll, move my piece and tell me where it ends. Ask where everyone is, or whose turn it is."
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "wins": "{name} wins!",
+  "rolled": "Rolled {n}"
+ },
+ "store": {
+  "name": "Snakes and Ladders",
+  "description": "Snakes and ladders with Emkay, by voice - for the whole family. \"Play snakes and ladders with Sonia and dad\": everyone gets a piece, and Emkay plays too. Say roll, or the number you rolled on a real die. Emkay moves the pieces, up the ladders and down the snakes. On your own board, tell Emkay where each piece ends. Say \"play snakes and ladders\".",
+  "examples": [
+   "play snakes and ladders with Sonia and dad",
+   "roll",
+   "I rolled 4",
+   "where are we",
+   "whose turn is it",
+   "play snakes and ladders on our own board",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Snakes and Ladders",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw away the saved game?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Landscape",
+  "where": "Where everyone is",
+  "board_kind": "Board"
+ },
+ "cp_board": {
+  "label": "Board",
+  "screen": "Emkay's board on the screen",
+  "own": "Your own board - you tell Emkay where the pieces end"
+ }
+}

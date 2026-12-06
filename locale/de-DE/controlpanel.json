@@ -1,0 +1,22 @@
+{
+ "snakesandladders.title": "Leiterspiel",
+ "snakesandladders.game": "Das Spiel",
+ "snakesandladders.none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+ "snakesandladders.playing": "Das Spiel läuft gerade.",
+ "snakesandladders.play": "Auf dem Gerät spielen",
+ "snakesandladders.started": "Es startet auf dem Gerät.",
+ "snakesandladders.reset": "Neu anfangen",
+ "snakesandladders.was_reset": "Das gespeicherte Spiel ist weg.",
+ "snakesandladders.confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+ "snakesandladders.stop": "Spiel beenden",
+ "snakesandladders.settings": "Einstellungen",
+ "snakesandladders.pictures": "Bilder zeigen",
+ "snakesandladders.layout": "Bildschirmausrichtung",
+ "snakesandladders.layout_auto": "Wie der Bildschirm steht",
+ "snakesandladders.layout_portrait": "Hochformat",
+ "snakesandladders.layout_landscape": "Querformat",
+ "snakesandladders.where": "Wo alle stehen",
+ "snakesandladders.board_kind": "Brett",
+ "snakesandladders.intro": "Das Leiterspiel mit Emkay per Stimme - für die ganze Familie. \"Spiele Leiterspiel mit Sonia und Papa\": alle bekommen eine Figur, und Emkay spielt mit. Sag würfeln, oder die Zahl, die du mit einem echten Würfel gewürfelt hast. Emkay zieht die Figuren, die Leitern hinauf und die Schlangen hinunter. Auf eurem eigenen Brett sagt ihr Emkay, wo die Figuren landen. Sag \"spiele Leiterspiel\".",
+ "snakesandladders.rules": "Regeln • Jeder hat eine Figur auf Feld 0; Emkay spielt mit. Ihr würfelt abwechselnd mit einem Würfel und zieht so viele Felder. • Landest du unten an einer Leiter: kletter hinauf. Landest du auf einem Schlangenkopf: rutsch hinunter zum Schwanz. • Eine Sechs gibt einen weiteren Wurf. Wer zuerst auf 100 landet, gewinnt - wirfst du zu viel, prallst du von 100 zurück. • Sag würfeln, dann würfelt Emkay für dich - oder würfle mit einem echten Würfel und sag die Zahl: ich habe 4 gewürfelt. • Auf eurem eigenen Brett, dessen Schlangen und Leitern Emkay nicht kennt: zieht die Figuren selbst und sagt Emkay, wo jede landet."
+}

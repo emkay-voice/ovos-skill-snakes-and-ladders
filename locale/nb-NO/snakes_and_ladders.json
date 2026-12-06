@@ -1,0 +1,160 @@
+{
+ "lang": "nb",
+ "title": "Stigespill",
+ "names": [
+  "stigespill",
+  "stigespillet",
+  "slanger og stiger"
+ ],
+ "levels": {},
+ "with": [
+  "med"
+ ],
+ "and": [
+  "og"
+ ],
+ "names_end": [
+  "på",
+  "takk"
+ ],
+ "own_board": [
+  "på vårt eget brett",
+  "på mitt eget brett",
+  "vårt eget brett",
+  "på et ekte brett"
+ ],
+ "screen_board": [
+  "på skjermen",
+  "på ditt brett"
+ ],
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva skal jeg si"
+ ],
+ "status_q": [
+  "hvor er vi",
+  "stillingen",
+  "status",
+  "hvem leder"
+ ],
+ "repeat": [
+  "gjenta",
+  "si det igjen",
+  "hvem sin tur er det",
+  "hva skjedde"
+ ],
+ "roll": [
+  "kast",
+  "kast terningen",
+  "kast for meg",
+  "trill",
+  "min tur"
+ ],
+ "quit": [
+  "slutt å spille",
+  "avslutt spillet",
+  "jeg vil slutte",
+  "pause spillet",
+  "stopp spillet"
+ ],
+ "restart": [
+  "begynn på nytt",
+  "fra begynnelsen",
+  "nytt spill"
+ ],
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Alle har en brikke på felt 0; Emkay spiller også. Dere bytter på å kaste én terning og flytte så mange felt.",
+  "Lander du ved foten av en stige: klatre opp. Lander du på et slangehode: skli ned til halen.",
+  "En sekser gir et kast til. Den første som lander på 100, vinner - kaster du for mye, går du tilbake fra 100.",
+  "Si kast, så kaster Emkay for deg - eller kast en ekte terning og si tallet: jeg kastet 4.",
+  "På deres eget brett, som Emkay ikke kjenner slangene og stigene på: flytt brikkene selv og si til Emkay hvor hver brikke havner."
+ ],
+ "say": {
+  "intro": "Velkommen til Stigespill!",
+  "welcome_back": "Velkommen tilbake til Stigespill.",
+  "bye": "Spillet er lagret. Si spill stigespill for å fortsette.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_rules": "Kast terningen og flytt - opp stigene, ned slangene, og den første på 100 vinner. Si kast, eller kast en ekte terning og si tallet.",
+  "intro_own": "Vi spiller på deres eget brett, så jeg kjenner ikke slangene og stigene: si etter hvert kast hvor brikken havner.",
+  "players": "Med i spillet: {names}.",
+  "turn_you": "Din tur - si kast.",
+  "turn_you_own": "Din tur - kast, og si tallet.",
+  "turn_name": "Nå er det {name} sin tur - si kast.",
+  "turn_name_own": "Nå er det {name} sin tur - kast, og si tallet.",
+  "you_roll": "Du kastet {n} og går fra {frm} til {to}.",
+  "name_rolls": "{name} kastet {n} og går fra {frm} til {to}.",
+  "i_roll": "Jeg kaster {n} og går fra {frm} til {to}.",
+  "ladder": "En stige - opp til {to}!",
+  "snake": "En slange - ned til {to}.",
+  "bounce": "For langt - tilbake til {to}.",
+  "six": "En sekser - kast igjen!",
+  "i_six": "En sekser - jeg kaster igjen.",
+  "i_roll_own": "Jeg kaster {n}. Flytt brikken min {n}, og si hvor den havner.",
+  "where_did_you_end": "Flytt {n} - hvor havner brikken?",
+  "noted": "{name} står på {pos}.",
+  "me": "meg",
+  "start": "start",
+  "on": "{name} på {pos}",
+  "positions": "{items}.",
+  "you_win": "Du står på 100 - du vinner! Godt spilt! Si nytt spill for et til.",
+  "name_wins": "{name} står på 100 - {name} vinner! Godt spilt! Si nytt spill for et til.",
+  "i_win": "Jeg står på 100 - jeg vinner! Godt spill! Si nytt spill for et til.",
+  "say_roll": "Si kast, eller tallet du kastet.",
+  "say_where": "Si feltet brikken havnet på.",
+  "help": "Si kast, så kaster jeg for deg - eller kast en ekte terning og si tallet. Spør hvor alle står, eller hvem sin tur det er.",
+  "help_own": "Kast, si tallet, flytt brikken på brettet deres, og si hvor den havner. Når jeg kaster, flytt brikken min og si hvor den havner. Spør hvor alle står, eller hvem sin tur det er."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "wins": "{name} vinner!",
+  "rolled": "Kastet {n}"
+ },
+ "store": {
+  "name": "Stigespill",
+  "description": "Stigespill med Emkay med stemmen - for hele familien. \"Spill stigespill med Sonia og pappa\": alle får en brikke, og Emkay spiller også. Si kast, eller tallet du kastet med en ekte terning. Emkay flytter brikkene, opp stigene og ned slangene. På deres eget brett sier dere til Emkay hvor brikkene havner. Si \"spill stigespill\".",
+  "examples": [
+   "spill stigespill med Sonia og pappa",
+   "kast",
+   "jeg kastet 4",
+   "hvor er vi",
+   "hvem sin tur er det",
+   "spill stigespill på vårt eget brett",
+   "vis reglene"
+  ]
+ },
+ "cp": {
+  "title": "Stigespill",
+  "game": "Spillet",
+  "none": "Ingen lagret spill – si spill for å starte et.",
+  "playing": "Spillet er i gang nå.",
+  "play": "Spill på enheten",
+  "started": "Det starter på enheten.",
+  "reset": "Begynn på nytt",
+  "was_reset": "Det lagrede spillet er borte.",
+  "confirm_reset": "Kaste det lagrede spillet?",
+  "stop": "Stopp spillet",
+  "settings": "Innstillinger",
+  "pictures": "Vis bilder",
+  "layout": "Skjermretning",
+  "layout_auto": "Slik skjermen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "where": "Hvor alle står",
+  "board_kind": "Brett"
+ },
+ "cp_board": {
+  "label": "Brett",
+  "screen": "Emkays brett på skjermen",
+  "own": "Deres eget brett - dere sier til Emkay hvor brikkene havner"
+ }
+}

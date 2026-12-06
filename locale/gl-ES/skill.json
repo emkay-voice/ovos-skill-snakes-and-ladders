@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Serpes e escaleiras",
+  "description": "Serpes e escaleiras con Emkay coa voz - para toda a familia. \"Xoga a serpes e escaleiras con Sonia e papá\": cada un ten unha ficha, e Emkay tamén xoga. Di tira, ou o número que sacaches cun dado de verdade. Emkay move as fichas, arriba polas escaleiras e abaixo polas serpes. No voso propio taboleiro, dicídelle a Emkay onde rematan as fichas. Di \"xoga a serpes e escaleiras\".",
+  "examples": [
+    "xoga a serpes e escaleiras con Sonia e papá",
+    "tira",
+    "saquei un 4",
+    "onde estamos",
+    "a quen lle toca",
+    "xoga a serpes e escaleiras no noso propio taboleiro",
+    "amosa as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

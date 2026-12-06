@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Cobras e escadas",
+  "description": "Cobras e escadas com a Emkay pela voz - para a família toda. \"Jogar cobras e escadas com a Sonia e o pai\": cada um tem uma peça, e a Emkay também joga. Diz lança, ou o número que tiraste num dado a sério. A Emkay anda com as peças, a subir as escadas e a descer as cobras. No vosso próprio tabuleiro, digam à Emkay onde ficam as peças. Diz \"jogar cobras e escadas\".",
+  "examples": [
+    "jogar cobras e escadas com Sonia e pai",
+    "lança",
+    "tirei 4",
+    "onde estamos",
+    "de quem é a vez",
+    "jogar cobras e escadas no nosso próprio tabuleiro",
+    "mostra as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

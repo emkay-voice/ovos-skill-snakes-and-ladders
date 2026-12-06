@@ -1,0 +1,161 @@
+{
+ "lang": "da",
+ "title": "Stigespil",
+ "names": [
+  "stigespil",
+  "stigespillet",
+  "slanger og stiger"
+ ],
+ "levels": {},
+ "with": [
+  "med"
+ ],
+ "and": [
+  "og"
+ ],
+ "names_end": [
+  "på",
+  "tak"
+ ],
+ "own_board": [
+  "på vores eget bræt",
+  "på mit eget bræt",
+  "vores eget bræt",
+  "mit eget bræt",
+  "på et rigtigt bræt"
+ ],
+ "screen_board": [
+  "på skærmen",
+  "på dit bræt"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg sige"
+ ],
+ "status_q": [
+  "hvor er vi",
+  "stillingen",
+  "status",
+  "hvem fører"
+ ],
+ "repeat": [
+  "gentag",
+  "sig det igen",
+  "hvis tur er det",
+  "hvad skete der"
+ ],
+ "roll": [
+  "slå",
+  "slå med terningen",
+  "slå for mig",
+  "kast",
+  "min tur"
+ ],
+ "quit": [
+  "stop med at spille",
+  "stop spillet",
+  "jeg vil stoppe",
+  "sæt spillet på pause",
+  "afslut spillet"
+ ],
+ "restart": [
+  "start forfra",
+  "fra begyndelsen",
+  "nyt spil"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Alle har en brik på felt 0; Emkay er også med. Man skiftes til at slå med én terning og flytte så mange felter.",
+  "Lander du for foden af en stige: kravl op ad den. Lander du på en slanges hoved: rutsj ned til halen.",
+  "En sekser giver et slag til. Den første, der lander på 100, vinder - slår du for meget, går du tilbage fra 100.",
+  "Sig slå, så slår Emkay for dig - eller slå med en rigtig terning og sig tallet: jeg slog 4.",
+  "På jeres eget bræt, hvis slanger og stiger Emkay ikke kender: flyt selv brikkerne og sig til Emkay, hvor hver brik ender."
+ ],
+ "say": {
+  "intro": "Velkommen til Stigespil!",
+  "welcome_back": "Velkommen tilbage til Stigespil.",
+  "bye": "Spillet er gemt. Sig spil stigespil for at fortsætte.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_rules": "Slå med terningen og ryk - op ad stigerne, ned ad slangerne, og den første på 100 vinder. Sig slå, eller slå med en rigtig terning og sig tallet.",
+  "intro_own": "Vi spiller på jeres eget bræt, så jeg kender ikke slangerne og stigerne: efter hvert slag siger I, hvor brikken ender.",
+  "players": "Med i spillet: {names}.",
+  "turn_you": "Din tur - sig slå.",
+  "turn_you_own": "Din tur - slå, og sig tallet.",
+  "turn_name": "Nu er det {name}s tur - sig slå.",
+  "turn_name_own": "Nu er det {name}s tur - slå, og sig tallet.",
+  "you_roll": "Du slog {n} og går fra {frm} til {to}.",
+  "name_rolls": "{name} slog {n} og går fra {frm} til {to}.",
+  "i_roll": "Jeg slår {n} og går fra {frm} til {to}.",
+  "ladder": "En stige - op til {to}!",
+  "snake": "En slange - ned til {to}.",
+  "bounce": "For langt - tilbage til {to}.",
+  "six": "En sekser - slå igen!",
+  "i_six": "En sekser - jeg slår igen.",
+  "i_roll_own": "Jeg slår {n}. Ryk min brik {n}, og sig hvor den ender.",
+  "where_did_you_end": "Ryk {n} - hvor ender brikken?",
+  "noted": "{name} står på {pos}.",
+  "me": "mig",
+  "start": "start",
+  "on": "{name} på {pos}",
+  "positions": "{items}.",
+  "you_win": "Du står på 100 - du vinder! Godt spillet! Sig nyt spil for et til.",
+  "name_wins": "{name} står på 100 - {name} vinder! Godt spillet! Sig nyt spil for et til.",
+  "i_win": "Jeg står på 100 - jeg vinder! Godt spil! Sig nyt spil for et til.",
+  "say_roll": "Sig slå, eller det tal du slog.",
+  "say_where": "Sig det felt, brikken endte på.",
+  "help": "Sig slå, så slår jeg for dig - eller slå med en rigtig terning og sig tallet. Spørg hvor alle står, eller hvis tur det er.",
+  "help_own": "Slå, sig tallet, ryk brikken på jeres bræt, og sig hvor den ender. Når jeg slår, så ryk min brik og sig hvor den ender. Spørg hvor alle står, eller hvis tur det er."
+ },
+ "panel": {
+  "you": "Dig",
+  "emkay": "Emkay",
+  "wins": "{name} vinder!",
+  "rolled": "Slog {n}"
+ },
+ "store": {
+  "name": "Stigespil",
+  "description": "Stigespil med Emkay med stemmen - for hele familien. \"Spil stigespil med Sonia og far\": alle får en brik, og Emkay er også med. Sig slå, eller det tal du slog med en rigtig terning. Emkay rykker brikkerne, op ad stigerne og ned ad slangerne. På jeres eget bræt siger I til Emkay, hvor brikkerne ender. Sig \"spil stigespil\".",
+  "examples": [
+   "spil stigespil med Sonia og far",
+   "slå",
+   "jeg slog 4",
+   "hvor er vi",
+   "hvis tur er det",
+   "spil stigespil på vores eget bræt",
+   "vis reglerne"
+  ]
+ },
+ "cp": {
+  "title": "Stigespil",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "where": "Hvor alle står",
+  "board_kind": "Bræt"
+ },
+ "cp_board": {
+  "label": "Bræt",
+  "screen": "Emkays bræt på skærmen",
+  "own": "Jeres eget bræt - I siger til Emkay, hvor brikkerne ender"
+ }
+}

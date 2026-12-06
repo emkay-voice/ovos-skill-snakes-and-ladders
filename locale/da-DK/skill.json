@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Stigespil",
+  "description": "Stigespil med Emkay med stemmen - for hele familien. \"Spil stigespil med Sonia og far\": alle får en brik, og Emkay er også med. Sig slå, eller det tal du slog med en rigtig terning. Emkay rykker brikkerne, op ad stigerne og ned ad slangerne. På jeres eget bræt siger I til Emkay, hvor brikkerne ender. Sig \"spil stigespil\".",
+  "examples": [
+    "spil stigespil med Sonia og far",
+    "slå",
+    "jeg slog 4",
+    "hvor er vi",
+    "hvis tur er det",
+    "spil stigespil på vores eget bræt",
+    "vis reglerne"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

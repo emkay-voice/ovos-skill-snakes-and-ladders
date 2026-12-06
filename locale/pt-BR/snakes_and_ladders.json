@@ -1,0 +1,160 @@
+{
+ "lang": "pt",
+ "title": "Cobras e escadas",
+ "names": [
+  "cobras e escadas",
+  "escadas e cobras",
+  "o jogo das escadas"
+ ],
+ "levels": {},
+ "with": [
+  "com"
+ ],
+ "and": [
+  "e"
+ ],
+ "names_end": [
+  "no",
+  "por favor"
+ ],
+ "own_board": [
+  "no nosso próprio tabuleiro",
+  "no meu próprio tabuleiro",
+  "nosso próprio tabuleiro",
+  "num tabuleiro de verdade"
+ ],
+ "screen_board": [
+  "na tela",
+  "no seu tabuleiro"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu digo"
+ ],
+ "status_q": [
+  "onde estamos",
+  "placar",
+  "situação",
+  "quem está ganhando"
+ ],
+ "repeat": [
+  "repita",
+  "diga de novo",
+  "de quem é a vez",
+  "o que aconteceu"
+ ],
+ "roll": [
+  "jogue",
+  "jogue o dado",
+  "jogue para mim",
+  "rola",
+  "minha vez"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "pare o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do começo",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Cada um tem uma peça na casa 0; a Emkay também joga. Na sua vez, jogue um dado e ande essas casas.",
+  "Caiu no pé de uma escada: suba. Caiu na cabeça de uma cobra: escorregue até o rabo.",
+  "Um seis dá outra jogada. O primeiro a chegar no 100 ganha - se tirar demais, volta a partir do 100.",
+  "Diga jogue, e a Emkay joga por você - ou jogue um dado de verdade e diga o número: tirei 4.",
+  "No seu próprio tabuleiro, cujas cobras e escadas a Emkay não conhece: movam as peças vocês mesmos e digam à Emkay onde cada uma para."
+ ],
+ "say": {
+  "intro": "Bem-vindo a Cobras e escadas!",
+  "welcome_back": "Bem-vindo de volta a Cobras e escadas.",
+  "bye": "O jogo está salvo. Diga jogar cobras e escadas para continuar.",
+  "list": "{items} e {last}",
+  "none": "ninguém",
+  "intro_rules": "Jogue o dado e ande - subindo as escadas, descendo as cobras, e o primeiro no 100 ganha. Diga jogue, ou jogue um dado de verdade e diga o número.",
+  "intro_own": "Jogamos no seu próprio tabuleiro, então não conheço as cobras e escadas dele: depois de cada jogada, me digam onde a peça para.",
+  "players": "Jogando: {names}.",
+  "turn_you": "Sua vez - diga jogue.",
+  "turn_you_own": "Sua vez - jogue, e diga o número.",
+  "turn_name": "É a vez de {name} - diga jogue.",
+  "turn_name_own": "É a vez de {name} - jogue, e diga o número.",
+  "you_roll": "Você tirou {n} e vai do {frm} ao {to}.",
+  "name_rolls": "{name} tirou {n} e vai do {frm} ao {to}.",
+  "i_roll": "Tiro {n} e vou do {frm} ao {to}.",
+  "ladder": "Uma escada - sobe até o {to}!",
+  "snake": "Uma cobra - desce até o {to}.",
+  "bounce": "Longe demais - volta ao {to}.",
+  "six": "Um seis - jogue de novo!",
+  "i_six": "Um seis - jogo de novo.",
+  "i_roll_own": "Tiro {n}. Ande minha peça {n}, e me diga onde ela para.",
+  "where_did_you_end": "Ande {n} - onde a peça para?",
+  "noted": "{name} está no {pos}.",
+  "me": "eu",
+  "start": "a largada",
+  "on": "{name} no {pos}",
+  "positions": "{items}.",
+  "you_win": "Você está no 100 - você ganha! Muito bem jogado! Diga novo jogo para outro.",
+  "name_wins": "{name} está no 100 - {name} ganha! Muito bem jogado! Diga novo jogo para outro.",
+  "i_win": "Estou no 100 - eu ganho! Bom jogo! Diga novo jogo para outro.",
+  "say_roll": "Diga jogue, ou o número que tirou.",
+  "say_where": "Diga a casa onde a peça parou.",
+  "help": "Diga jogue e eu jogo por você - ou jogue um dado de verdade e diga o número. Pergunte onde cada um está, ou de quem é a vez.",
+  "help_own": "Jogue, diga o número, ande a peça no seu tabuleiro, e me diga onde ela para. Quando eu jogar, ande minha peça e me diga onde ela para. Pergunte onde cada um está, ou de quem é a vez."
+ },
+ "panel": {
+  "you": "Você",
+  "emkay": "Emkay",
+  "wins": "{name} ganha!",
+  "rolled": "Saiu {n}"
+ },
+ "store": {
+  "name": "Cobras e escadas",
+  "description": "Cobras e escadas com a Emkay pela voz - para a família toda. \"Jogar cobras e escadas com Sonia e papai\": cada um tem uma peça, e a Emkay também joga. Diga jogue, ou o número que tirou num dado de verdade. A Emkay anda as peças, subindo as escadas e descendo as cobras. No seu próprio tabuleiro, digam à Emkay onde as peças param. Diga \"jogar cobras e escadas\".",
+  "examples": [
+   "jogar cobras e escadas com Sonia e papai",
+   "jogue",
+   "tirei 4",
+   "onde estamos",
+   "de quem é a vez",
+   "jogar cobras e escadas no nosso próprio tabuleiro",
+   "mostre as regras"
+  ]
+ },
+ "cp": {
+  "title": "Cobras e escadas",
+  "game": "O jogo",
+  "none": "Nenhum jogo salvo – diga jogar para começar um.",
+  "playing": "O jogo está em andamento.",
+  "play": "Jogar no aparelho",
+  "started": "Começa no aparelho.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo salvo foi apagado.",
+  "confirm_reset": "Apagar o jogo salvo?",
+  "stop": "Parar o jogo",
+  "settings": "Configurações",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação da tela",
+  "layout_auto": "Como a tela está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "where": "Onde cada um está",
+  "board_kind": "Tabuleiro"
+ },
+ "cp_board": {
+  "label": "Tabuleiro",
+  "screen": "O tabuleiro da Emkay na tela",
+  "own": "Seu próprio tabuleiro - vocês dizem à Emkay onde as peças param"
+ }
+}

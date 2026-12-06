@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Scale e serpenti",
+  "description": "Scale e serpenti con Emkay con la voce - per tutta la famiglia. \"Gioca a scale e serpenti con Sonia e papà\": ognuno ha una pedina, e anche Emkay gioca. Di' tira, o il numero fatto con un dado vero. Emkay muove le pedine, su per le scale e giù per i serpenti. Sul vostro tabellone, dite a Emkay dove arrivano le pedine. Di' \"gioca a scale e serpenti\".",
+  "examples": [
+    "gioca a scale e serpenti con Sonia e papà",
+    "tira",
+    "ho fatto 4",
+    "dove siamo",
+    "a chi tocca",
+    "gioca a scale e serpenti sul nostro tabellone",
+    "mostra le regole"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

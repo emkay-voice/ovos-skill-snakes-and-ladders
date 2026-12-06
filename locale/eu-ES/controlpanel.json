@@ -1,0 +1,22 @@
+{
+ "snakesandladders.title": "Sugeak eta eskailerak",
+ "snakesandladders.game": "Jokoa",
+ "snakesandladders.none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+ "snakesandladders.playing": "Jokoa martxan dago.",
+ "snakesandladders.play": "Jokatu gailuan",
+ "snakesandladders.started": "Gailuan hasten da.",
+ "snakesandladders.reset": "Hasi berriro",
+ "snakesandladders.was_reset": "Gordetako jokoa ezabatu da.",
+ "snakesandladders.confirm_reset": "Gordetako jokoa ezabatu?",
+ "snakesandladders.stop": "Gelditu jokoa",
+ "snakesandladders.settings": "Ezarpenak",
+ "snakesandladders.pictures": "Erakutsi irudiak",
+ "snakesandladders.layout": "Pantailaren norabidea",
+ "snakesandladders.layout_auto": "Pantaila dagoen bezala",
+ "snakesandladders.layout_portrait": "Bertikala",
+ "snakesandladders.layout_landscape": "Horizontala",
+ "snakesandladders.where": "Non dagoen bakoitza",
+ "snakesandladders.board_kind": "Taula",
+ "snakesandladders.intro": "Sugeak eta eskailerak Emkayrekin ahotsez - familia osoarentzat. \"Jokatu sugeak eta eskailerak jokalariak Sonia eta aita\": bakoitzak fitxa bat du, eta Emkayk ere jokatzen du. Esan bota, edo benetako dado batekin atera duzun zenbakia. Emkayk fitxak mugitzen ditu, eskaileretan gora eta sugeetan behera. Zuen taulan, esan Emkayri non amaitzen diren fitxak. Esan \"jokatu sugeak eta eskailerak\".",
+ "snakesandladders.rules": "Arauak • Bakoitzak fitxa bat du 0 laukian; Emkayk ere jokatzen du. Txandaka, bota dado bat eta aurreratu hainbat lauki. • Eskailera baten oinera iristen bazara: igo. Suge baten burura iristen bazara: irristatu buztaneraino. • Sei batek beste jaurtiketa bat ematen du. 100era lehenik iristen denak irabazten du - gehiegi ateratzen baduzu, 100etik atzera egiten duzu. • Esan bota, eta Emkayk botako du zuregatik - edo bota benetako dado bat eta esan zenbakia: 4 atera dut. • Zuen taulan, zeinaren sugeak eta eskailerak Emkayk ez dituen ezagutzen: mugitu fitxak zuek eta esan Emkayri non amaitzen den bakoitza."
+}

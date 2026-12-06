@@ -1,0 +1,160 @@
+{
+ "lang": "eu",
+ "title": "Sugeak eta eskailerak",
+ "names": [
+  "sugeak eta eskailerak",
+  "eskailerak eta sugeak",
+  "eskaileren jokoa"
+ ],
+ "levels": {},
+ "with": [
+  "jokalariak",
+  "jokalariekin"
+ ],
+ "and": [
+  "eta"
+ ],
+ "names_end": [
+  "gure",
+  "mesedez"
+ ],
+ "own_board": [
+  "gure taulan",
+  "nire taulan",
+  "gure taula",
+  "benetako taula batean"
+ ],
+ "screen_board": [
+  "pantailan",
+  "zure taulan"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer esan behar dut"
+ ],
+ "status_q": [
+  "non gaude",
+  "markagailua",
+  "egoera",
+  "nor doa irabazten"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "noren txanda da",
+  "zer gertatu da"
+ ],
+ "roll": [
+  "bota",
+  "bota dadoa",
+  "bota niregatik",
+  "jaurti",
+  "nire txanda"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Bakoitzak fitxa bat du 0 laukian; Emkayk ere jokatzen du. Txandaka, bota dado bat eta aurreratu hainbat lauki.",
+  "Eskailera baten oinera iristen bazara: igo. Suge baten burura iristen bazara: irristatu buztaneraino.",
+  "Sei batek beste jaurtiketa bat ematen du. 100era lehenik iristen denak irabazten du - gehiegi ateratzen baduzu, 100etik atzera egiten duzu.",
+  "Esan bota, eta Emkayk botako du zuregatik - edo bota benetako dado bat eta esan zenbakia: 4 atera dut.",
+  "Zuen taulan, zeinaren sugeak eta eskailerak Emkayk ez dituen ezagutzen: mugitu fitxak zuek eta esan Emkayri non amaitzen den bakoitza."
+ ],
+ "say": {
+  "intro": "Ongi etorri Sugeak eta eskailerak jokora!",
+  "welcome_back": "Ongi etorri berriro Sugeak eta eskailerak jokora.",
+  "bye": "Jokoa gordeta dago. Esan jokatu sugeak eta eskailerak jarraitzeko.",
+  "list": "{items} eta {last}",
+  "none": "inor ez",
+  "intro_rules": "Bota dadoa eta aurreratu - eskaileretan gora, sugeetan behera, eta 100ean lehena denak irabazten du. Esan bota, edo bota benetako dado bat eta esan zenbakia.",
+  "intro_own": "Zuen taulan jokatzen dugu, beraz ez ditut bere sugeak eta eskailerak ezagutzen: jaurtiketa bakoitzaren ondoren, esan non amaitzen den fitxa.",
+  "players": "Jokalariak: {names}.",
+  "turn_you": "Zure txanda - esan bota.",
+  "turn_you_own": "Zure txanda - bota, eta esan zenbakia.",
+  "turn_name": "{name}(r)en txanda - esan bota.",
+  "turn_name_own": "{name}(r)en txanda - bota, eta esan zenbakia.",
+  "you_roll": "{n} atera duzu eta {frm}tik {to}ra zoaz.",
+  "name_rolls": "{name}(e)k {n} atera du eta {frm}tik {to}ra doa.",
+  "i_roll": "{n} ateratzen dut eta {frm}tik {to}ra noa.",
+  "ladder": "Eskailera bat - {to}ra gora!",
+  "snake": "Suge bat - {to}ra behera.",
+  "bounce": "Gehiegi - {to}ra atzera.",
+  "six": "Sei bat - bota berriro!",
+  "i_six": "Sei bat - berriro botatzen dut.",
+  "i_roll_own": "{n} ateratzen dut. Mugitu nire fitxa {n} lauki, eta esan non amaitzen den.",
+  "where_did_you_end": "Aurreratu {n} - non amaitzen da fitxa?",
+  "noted": "{name} {pos}ean dago.",
+  "me": "ni",
+  "start": "hasiera",
+  "on": "{name} {pos}ean",
+  "positions": "{items}.",
+  "you_win": "100ean zaude - zuk irabazten duzu! Ondo jokatua! Esan joko berria beste baterako.",
+  "name_wins": "{name} 100ean dago - {name}(e)k irabazten du! Ondo jokatua! Esan joko berria beste baterako.",
+  "i_win": "100ean nago - nik irabazten dut! Joko ona! Esan joko berria beste baterako.",
+  "say_roll": "Esan bota, edo atera duzun zenbakia.",
+  "say_where": "Esan fitxa zein laukitan amaitu den.",
+  "help": "Esan bota eta zuregatik botako dut - edo bota benetako dado bat eta esan zenbakia. Galdetu non dagoen bakoitza, edo noren txanda den.",
+  "help_own": "Bota, esan zenbakia, mugitu fitxa zuen taulan, eta esan non amaitzen den. Nik botatzen dudanean, mugitu nire fitxa eta esan non amaitzen den. Galdetu non dagoen bakoitza, edo noren txanda den."
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "wins": "{name}(e)k irabazi du!",
+  "rolled": "Atera da: {n}"
+ },
+ "store": {
+  "name": "Sugeak eta eskailerak",
+  "description": "Sugeak eta eskailerak Emkayrekin ahotsez - familia osoarentzat. \"Jokatu sugeak eta eskailerak jokalariak Sonia eta aita\": bakoitzak fitxa bat du, eta Emkayk ere jokatzen du. Esan bota, edo benetako dado batekin atera duzun zenbakia. Emkayk fitxak mugitzen ditu, eskaileretan gora eta sugeetan behera. Zuen taulan, esan Emkayri non amaitzen diren fitxak. Esan \"jokatu sugeak eta eskailerak\".",
+  "examples": [
+   "jokatu sugeak eta eskailerak jokalariak Sonia eta aita",
+   "bota",
+   "4 atera dut",
+   "non gaude",
+   "noren txanda da",
+   "jokatu sugeak eta eskailerak gure taulan",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Sugeak eta eskailerak",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "where": "Non dagoen bakoitza",
+  "board_kind": "Taula"
+ },
+ "cp_board": {
+  "label": "Taula",
+  "screen": "Emkayren taula pantailan",
+  "own": "Zuen taula - esaten diozue Emkayri non amaitzen diren fitxak"
+ }
+}

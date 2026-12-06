@@ -1,0 +1,22 @@
+{
+ "snakesandladders.title": "Stigespill",
+ "snakesandladders.game": "Spillet",
+ "snakesandladders.none": "Ingen lagret spill – si spill for å starte et.",
+ "snakesandladders.playing": "Spillet er i gang nå.",
+ "snakesandladders.play": "Spill på enheten",
+ "snakesandladders.started": "Det starter på enheten.",
+ "snakesandladders.reset": "Begynn på nytt",
+ "snakesandladders.was_reset": "Det lagrede spillet er borte.",
+ "snakesandladders.confirm_reset": "Kaste det lagrede spillet?",
+ "snakesandladders.stop": "Stopp spillet",
+ "snakesandladders.settings": "Innstillinger",
+ "snakesandladders.pictures": "Vis bilder",
+ "snakesandladders.layout": "Skjermretning",
+ "snakesandladders.layout_auto": "Slik skjermen står",
+ "snakesandladders.layout_portrait": "Stående",
+ "snakesandladders.layout_landscape": "Liggende",
+ "snakesandladders.where": "Hvor alle står",
+ "snakesandladders.board_kind": "Brett",
+ "snakesandladders.intro": "Stigespill med Emkay med stemmen - for hele familien. \"Spill stigespill med Sonia og pappa\": alle får en brikke, og Emkay spiller også. Si kast, eller tallet du kastet med en ekte terning. Emkay flytter brikkene, opp stigene og ned slangene. På deres eget brett sier dere til Emkay hvor brikkene havner. Si \"spill stigespill\".",
+ "snakesandladders.rules": "Regler • Alle har en brikke på felt 0; Emkay spiller også. Dere bytter på å kaste én terning og flytte så mange felt. • Lander du ved foten av en stige: klatre opp. Lander du på et slangehode: skli ned til halen. • En sekser gir et kast til. Den første som lander på 100, vinner - kaster du for mye, går du tilbake fra 100. • Si kast, så kaster Emkay for deg - eller kast en ekte terning og si tallet: jeg kastet 4. • På deres eget brett, som Emkay ikke kjenner slangene og stigene på: flytt brikkene selv og si til Emkay hvor hver brikke havner."
+}

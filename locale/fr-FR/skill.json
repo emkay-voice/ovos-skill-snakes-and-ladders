@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-snakes-and-ladders.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-snakes-and-ladders",
+  "package_name": "ovos-skill-snakes-and-ladders",
+  "pip_spec": "ovos-skill-snakes-and-ladders",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Serpents et échelles",
+  "description": "Serpents et échelles avec Emkay, à la voix - pour toute la famille. \"Joue à serpents et échelles avec Sonia et papa\" : chacun a un pion, et Emkay joue aussi. Dis lance, ou le nombre fait avec un vrai dé. Emkay déplace les pions, en haut des échelles et en bas des serpents. Sur votre propre plateau, dites à Emkay où arrivent les pions. Dis \"joue à serpents et échelles\".",
+  "examples": [
+    "joue à serpents et échelles avec Sonia et papa",
+    "lance",
+    "j'ai fait 4",
+    "où on en est",
+    "c'est à qui",
+    "joue à serpents et échelles sur notre propre plateau",
+    "montre les règles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png"
+}

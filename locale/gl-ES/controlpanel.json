@@ -1,0 +1,22 @@
+{
+ "snakesandladders.title": "Serpes e escaleiras",
+ "snakesandladders.game": "A partida",
+ "snakesandladders.none": "Non hai partida gardada – di xoga para comezar unha.",
+ "snakesandladders.playing": "A partida está en curso.",
+ "snakesandladders.play": "Xogar no dispositivo",
+ "snakesandladders.started": "Comeza no dispositivo.",
+ "snakesandladders.reset": "Comezar de novo",
+ "snakesandladders.was_reset": "A partida gardada borrouse.",
+ "snakesandladders.confirm_reset": "Borrar a partida gardada?",
+ "snakesandladders.stop": "Parar a partida",
+ "snakesandladders.settings": "Axustes",
+ "snakesandladders.pictures": "Amosar imaxes",
+ "snakesandladders.layout": "Orientación da pantalla",
+ "snakesandladders.layout_auto": "Segundo a pantalla",
+ "snakesandladders.layout_portrait": "Vertical",
+ "snakesandladders.layout_landscape": "Horizontal",
+ "snakesandladders.where": "Onde está cada un",
+ "snakesandladders.board_kind": "Taboleiro",
+ "snakesandladders.intro": "Serpes e escaleiras con Emkay coa voz - para toda a familia. \"Xoga a serpes e escaleiras con Sonia e papá\": cada un ten unha ficha, e Emkay tamén xoga. Di tira, ou o número que sacaches cun dado de verdade. Emkay move as fichas, arriba polas escaleiras e abaixo polas serpes. No voso propio taboleiro, dicídelle a Emkay onde rematan as fichas. Di \"xoga a serpes e escaleiras\".",
+ "snakesandladders.rules": "Regras • Cada un ten unha ficha na casa 0; Emkay tamén xoga. Por quendas, tira un dado e avanza esas casas. • Se caes ao pé dunha escaleira: sube. Se caes na cabeza dunha serpe: baixa ata o rabo. • Un seis dá outra tirada. O primeiro en chegar ao 100 gaña - se sacas de máis, rebotas desde o 100. • Di tira, e Emkay tira por ti - ou tira un dado de verdade e di o número: saquei un 4. • No voso propio taboleiro, cuxas serpes e escaleiras Emkay non coñece: movede vós as fichas e dicídelle a Emkay onde remata cada unha."
+}
