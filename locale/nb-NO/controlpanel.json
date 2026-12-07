@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Regler • Alle har en brikke på felt 0; Emkay spiller også. Dere bytter på å kaste én terning og flytte så mange felt. • Lander du ved foten av en stige: klatre opp. Lander du på et slangehode: skli ned til halen. • En sekser gir et kast til. Den første som lander på 100, vinner - kaster du for mye, går du tilbake fra 100. • Si kast, så kaster Emkay for deg - eller kast en ekte terning og si tallet: jeg kastet 4. • På deres eget brett, som Emkay ikke kjenner slangene og stigene på: flytt brikkene selv og si til Emkay hvor hver brikke havner.",
  "snakesandladders.board_label": "Brett",
  "snakesandladders.board_screen": "Emkays brett på skjermen",
- "snakesandladders.board_own": "Deres eget brett - dere sier til Emkay hvor brikkene havner"
+ "snakesandladders.board_own": "Deres eget brett - dere sier til Emkay hvor brikkene havner",
+ "snakesandladders.answer_seconds": "Betenkningstid (sekunder)",
+ "snakesandladders.answer_seconds.hint": "Hvor lenge det ventes stille på et svar – og lyttes uten vekkeord – før en vennlig påminnelse."
 }

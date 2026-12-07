@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Reglas • Cada uno tiene una ficha en la casilla 0; Emkay también juega. Por turnos, tira un dado y avanza esas casillas. • Si caes al pie de una escalera: sube. Si caes en la cabeza de una serpiente: baja hasta la cola. • Un seis da otra tirada. El primero en llegar al 100 gana - si sacas de más, rebotas desde el 100. • Di tira, y Emkay tira por ti - o tira un dado de verdad y di el número: he sacado un 4. • En vuestro propio tablero, cuyas serpientes y escaleras Emkay no conoce: mueved las fichas vosotros y decidle a Emkay dónde acaba cada una.",
  "snakesandladders.board_label": "Tablero",
  "snakesandladders.board_screen": "El tablero de Emkay en la pantalla",
- "snakesandladders.board_own": "Vuestro propio tablero - le decís a Emkay dónde acaban las fichas"
+ "snakesandladders.board_own": "Vuestro propio tablero - le decís a Emkay dónde acaban las fichas",
+ "snakesandladders.answer_seconds": "Tiempo para pensar (segundos)",
+ "snakesandladders.answer_seconds.hint": "Cuánto tiempo espera en silencio una respuesta – escuchando sin palabra de activación – antes de un recordatorio amable."
 }
