@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Arauak • Bakoitzak fitxa bat du 0 laukian; Emkayk ere jokatzen du. Txandaka, bota dado bat eta aurreratu hainbat lauki. • Eskailera baten oinera iristen bazara: igo. Suge baten burura iristen bazara: irristatu buztaneraino. • Sei batek beste jaurtiketa bat ematen du. 100era lehenik iristen denak irabazten du - gehiegi ateratzen baduzu, 100etik atzera egiten duzu. • Esan bota, eta Emkayk botako du zuregatik - edo bota benetako dado bat eta esan zenbakia: 4 atera dut. • Zuen taulan, zeinaren sugeak eta eskailerak Emkayk ez dituen ezagutzen: mugitu fitxak zuek eta esan Emkayri non amaitzen den bakoitza.",
  "snakesandladders.board_label": "Taula",
  "snakesandladders.board_screen": "Emkayren taula pantailan",
- "snakesandladders.board_own": "Zuen taula - esaten diozue Emkayri non amaitzen diren fitxak"
+ "snakesandladders.board_own": "Zuen taula - esaten diozue Emkayri non amaitzen diren fitxak",
+ "snakesandladders.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "snakesandladders.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik."
 }

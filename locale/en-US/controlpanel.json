@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Rules • Everyone has a piece on square 0; Emkay plays too. Take turns to roll one die and move that many squares. • Land at the foot of a ladder: climb up it. Land on a snake's head: slide down to its tail. • A six gives another roll. The first to land on 100 wins - roll too much, and you bounce back from 100. • Say roll, and Emkay rolls for you - or roll a real die and say the number: I rolled 4. • On your own board, whose snakes and ladders Emkay does not know: move the pieces yourself and tell Emkay where each one ends.",
  "snakesandladders.board_label": "Board",
  "snakesandladders.board_screen": "Emkay's board on the screen",
- "snakesandladders.board_own": "Your own board - you tell Emkay where the pieces end"
+ "snakesandladders.board_own": "Your own board - you tell Emkay where the pieces end",
+ "snakesandladders.answer_seconds": "Time to think (seconds)",
+ "snakesandladders.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
 }

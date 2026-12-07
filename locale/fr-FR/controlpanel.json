@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Règles • Chacun a un pion sur la case 0 ; Emkay joue aussi. À tour de rôle, lance un dé et avance d'autant de cases. • Au pied d'une échelle : grimpe. Sur la tête d'un serpent : glisse jusqu'à sa queue. • Un six donne un autre lancer. Le premier sur 100 gagne - si tu fais trop, tu repars en arrière depuis 100. • Dis lance, et Emkay lance pour toi - ou lance un vrai dé et dis le nombre : j'ai fait 4. • Sur votre propre plateau, dont Emkay ne connaît pas les serpents et les échelles : déplacez les pions vous-mêmes et dites à Emkay où chacun arrive.",
  "snakesandladders.board_label": "Plateau",
  "snakesandladders.board_screen": "Le plateau d'Emkay à l'écran",
- "snakesandladders.board_own": "Votre propre plateau - vous dites à Emkay où arrivent les pions"
+ "snakesandladders.board_own": "Votre propre plateau - vous dites à Emkay où arrivent les pions",
+ "snakesandladders.answer_seconds": "Temps de réflexion (secondes)",
+ "snakesandladders.answer_seconds.hint": "Combien de temps il attend une réponse en silence – en écoutant sans mot d'activation – avant un gentil rappel."
 }

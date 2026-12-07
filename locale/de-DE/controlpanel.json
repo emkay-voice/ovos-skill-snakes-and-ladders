@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Regeln • Jeder hat eine Figur auf Feld 0; Emkay spielt mit. Ihr würfelt abwechselnd mit einem Würfel und zieht so viele Felder. • Landest du unten an einer Leiter: kletter hinauf. Landest du auf einem Schlangenkopf: rutsch hinunter zum Schwanz. • Eine Sechs gibt einen weiteren Wurf. Wer zuerst auf 100 landet, gewinnt - wirfst du zu viel, prallst du von 100 zurück. • Sag würfeln, dann würfelt Emkay für dich - oder würfle mit einem echten Würfel und sag die Zahl: ich habe 4 gewürfelt. • Auf eurem eigenen Brett, dessen Schlangen und Leitern Emkay nicht kennt: zieht die Figuren selbst und sagt Emkay, wo jede landet.",
  "snakesandladders.board_label": "Brett",
  "snakesandladders.board_screen": "Emkays Brett auf dem Bildschirm",
- "snakesandladders.board_own": "Euer eigenes Brett - ihr sagt Emkay, wo die Figuren landen"
+ "snakesandladders.board_own": "Euer eigenes Brett - ihr sagt Emkay, wo die Figuren landen",
+ "snakesandladders.answer_seconds": "Bedenkzeit (Sekunden)",
+ "snakesandladders.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung."
 }

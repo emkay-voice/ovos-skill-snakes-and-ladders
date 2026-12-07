@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Regler • Alla har en pjäs på ruta 0; Emkay spelar också. Turas om att slå en tärning och flytta så många rutor. • Landar du vid foten av en stege: klättra upp. Landar du på ett ormhuvud: glid ner till svansen. • En sexa ger ett slag till. Den som först landar på 100 vinner - slår du för mycket studsar du tillbaka från 100. • Säg slå, så slår Emkay åt dig - eller slå en riktig tärning och säg siffran: jag slog 4. • På ert eget bräde, vars ormar och stegar Emkay inte känner: flytta pjäserna själva och säg till Emkay var varje pjäs hamnar.",
  "snakesandladders.board_label": "Bräde",
  "snakesandladders.board_screen": "Emkays bräde på skärmen",
- "snakesandladders.board_own": "Ert eget bräde - ni säger till Emkay var pjäserna hamnar"
+ "snakesandladders.board_own": "Ert eget bräde - ni säger till Emkay var pjäserna hamnar",
+ "snakesandladders.answer_seconds": "Betänketid (sekunder)",
+ "snakesandladders.answer_seconds.hint": "Hur länge den väntar tyst på ett svar – och lyssnar utan väckningsord – innan en vänlig påminnelse."
 }

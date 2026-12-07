@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Regole • Ognuno ha una pedina sulla casella 0; anche Emkay gioca. A turno si tira un dado e si avanza di tante caselle. • Se arrivi ai piedi di una scala: sali. Se arrivi sulla testa di un serpente: scivola giù fino alla coda. • Un sei dà un altro tiro. Il primo ad arrivare a 100 vince - se tiri troppo, rimbalzi indietro da 100. • Di' tira, ed Emkay tira per te - o tira un dado vero e di' il numero: ho fatto 4. • Sul vostro tabellone, di cui Emkay non conosce serpenti e scale: muovete voi le pedine e dite a Emkay dove arriva ognuna.",
  "snakesandladders.board_label": "Tabellone",
  "snakesandladders.board_screen": "Il tabellone di Emkay sullo schermo",
- "snakesandladders.board_own": "Il vostro tabellone - dite a Emkay dove arrivano le pedine"
+ "snakesandladders.board_own": "Il vostro tabellone - dite a Emkay dove arrivano le pedine",
+ "snakesandladders.answer_seconds": "Tempo per pensare (secondi)",
+ "snakesandladders.answer_seconds.hint": "Quanto aspetta in silenzio una risposta – ascoltando senza parola di attivazione – prima di un gentile promemoria."
 }

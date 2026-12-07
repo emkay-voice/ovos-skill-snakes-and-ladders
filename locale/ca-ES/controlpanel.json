@@ -21,5 +21,7 @@
  "snakesandladders.rules": "Regles • Cadascú té una fitxa a la casella 0; l'Emkay també juga. Per torns, tira un dau i avança aquestes caselles. • Si caus al peu d'una escala: puja. Si caus al cap d'una serp: baixa fins a la cua. • Un sis dona una altra tirada. El primer a arribar al 100 guanya - si en treus massa, rebots des del 100. • Digues tira, i l'Emkay tira per tu - o tira un dau de veritat i digues el número: he tret un 4. • Al vostre tauler, del qual l'Emkay no coneix les serps i les escales: moveu vosaltres les fitxes i digueu a l'Emkay on acaba cadascuna.",
  "snakesandladders.board_label": "Tauler",
  "snakesandladders.board_screen": "El tauler de l'Emkay a la pantalla",
- "snakesandladders.board_own": "El vostre tauler - digueu a l'Emkay on acaben les fitxes"
+ "snakesandladders.board_own": "El vostre tauler - digueu a l'Emkay on acaben les fitxes",
+ "snakesandladders.answer_seconds": "Temps per pensar (segons)",
+ "snakesandladders.answer_seconds.hint": "Quant de temps espera en silenci una resposta – escoltant sense paraula d'activació – abans d'un recordatori amable."
 }
