@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#B45309' width='50' height='50' style='vertical-align:bottom'/> Snakes and Ladders
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/icon.png' card_color='#B45309' width='50' height='50' style='vertical-align:bottom'/> Snakes and Ladders
 
 **Snakes and ladders with Emkay, by voice – for the whole family.** *"Play snakes and ladders with
 Sonia and dad"*: everyone gets a piece, and Emkay plays too. Say *roll* and Emkay rolls for you on
@@ -6,7 +6,7 @@ the screen – or roll a real die and say the number. Emkay moves the pieces, up
 the snakes, and says whose turn it is: *"Now it is dad's turn."* Playing on your own board? Then
 tell Emkay where each piece ends. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Snakes and ladders on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Snakes and ladders on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/screenshot.png' alt='Snakes and ladders on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-snakes-and-ladders/main/screenshot-portrait.png' alt='Snakes and ladders on a standing screen' height='300'/>
 
 ## Examples
 
